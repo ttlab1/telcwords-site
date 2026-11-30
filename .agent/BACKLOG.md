@@ -8,8 +8,9 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-17: owner confirmed the 2026-11-16 technical-seo deploy live.
 - [x] 2026-11-17: owner granted web fetch access to telcwords.com; live checks work again.
       If fetch is refused in a scheduled run, report it at once.
-      2026-11-27 and 2026-11-30: fetch blocked (PROVENANCE_REQUIRED) in unattended runs; owner asked
-      to allow it permanently. Verify 9f57df4 + favicon deploy when fetch works.
+      2026-11-27 and 2026-11-30: fetch blocked (PROVENANCE_REQUIRED) in unattended runs. 2026-11-30 the
+      owner approved fetch live; 9f57df4 and the favicon deploy verified. Next unattended run shows
+      whether the approval persists; if blocked again, report at once.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
       fresh, unique query string and re-fetch before concluding a deploy failed.
 - [ ] index.html head: og:site_name, WebSite JSON-LD, theme-color; link to /start.html
@@ -24,6 +25,8 @@ findings at the right place, and keep this file short and current.
       is deleted from the repo (use a throwaway probe file) and record the answer in
       PLAYBOOK §1.
 - [x] 2026-11-16: structured data reviewed; Article added on the two guides.
+- [ ] Low: site.webmanifest served as text/plain (AddType in .htaccess; only bundled with another
+      .htaccess change).
 - [ ] Proposal only: viewport `user-scalable=no` in `index.html` (accessibility).
 - [ ] Submit sitemap / verify site in Bing Webmaster Tools (needs the owner; Bing
       already sends about half as many organic visits as Google).

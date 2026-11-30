@@ -9,6 +9,19 @@ Same situation as the 2026-11-27 content run. Consequence: the 2026-11-27 favico
 this run's push are both still unverified live. Owner can check:
 https://telcwords.com/deploy-check.txt should read `2026-11-30T09:49:20Z deploy probe: technical-seo run`.
 
+## Update 2026-11-30 ~10:20 UTC: verified live (owner present, fetch approved)
+- deploy-check.txt?nocache=9f57df4-1018 = `2026-11-30T09:49:20Z deploy probe: technical-seo run` (this push is live).
+- sitemap.xml?nocache=… : 11 <loc>, 10 with lastmod 2026-11-30, root 2026-11-27 (correct).
+- site.webmanifest?nocache=… : new version with 192/512 icons, so the 2026-11-27 favicon deploy is live too.
+- Home page: Wiktionary credit line present (2026-11-27 plural game live).
+- Not checkable via fetch: CSS strings (the tool converts HTML to text and drops <style>). The same
+  commit's probe is live, so the CSS change is live too.
+- Caveat confirmed again: the PLAIN URL deploy-check.txt (no query) still returned the 11-26 probe,
+  and a first query (?t=…c) returned stale copies (sitemap with 9 URLs/2026-10-24). This is the fetch tool's cache,
+  not the site. Always use a fresh, unique query string and re-fetch before concluding anything.
+- Minor finding: site.webmanifest is served as text/plain (would need an AddType in .htaccess;
+  browsers accept it; not worth an .htaccess change on its own).
+
 ## Audited (repo, all 11 HTML pages + config)
 - §4 self-check script on all 11 pages: one title, one description ≤160, self canonical,
   og:url = canonical, one h1, lang=en, viewport, GA4, all OG/Twitter tags incl. og:image,

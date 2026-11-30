@@ -157,3 +157,5 @@ commits. Record every title/description change with old and new text.
   Sitemap lastmod 2026-11-30 (10 pages). index.html, .htaccess, robots.txt untouched.
 - Full audit: 0 self-check failures on 11 pages; no orphans; structured data unchanged.
 - NOT verified live: web fetch blocked (PROVENANCE_REQUIRED). Probe = 2026-11-30T09:49:20Z.
+- Update ~10:20 UTC: verified live after the owner approved fetch (probe 09:49:20Z, sitemap 11 URLs with
+  11-30, new manifest → favicon deploy also live). Plain URLs and first queries can return stale cached copies.
