@@ -8,14 +8,15 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-17: owner confirmed the 2026-11-16 technical-seo deploy live.
 - [x] 2026-11-17: owner granted web fetch access to telcwords.com; live checks work again.
       If fetch is refused in a scheduled run, report it at once.
+      2026-11-27 and 2026-11-30: fetch blocked (PROVENANCE_REQUIRED) in unattended runs; owner asked
+      to allow it permanently. Verify 9f57df4 + favicon deploy when fetch works.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
       fresh, unique query string and re-fetch before concluding a deploy failed.
 - [ ] index.html head: og:site_name, WebSite JSON-LD, theme-color; link to /start.html
       (only in a run that can verify live).
-- [ ] 320 px overflow on level pages, topic page and articles guide (6–52 px). 2026-11-27: on
-      telc-a2-vocabulary.html the cause is the nowrap CTA "▶ Practise TELC A2 words now" (330 px).
+- [x] 2026-11-30 (`9f57df4`): 320 px overflow fixed (big CTA wraps ≤360 px; topic-table cells wrap).
 - [ ] Proposal: contrast of white text on the green das badge (~2.3:1).
-- [ ] Manifest has no 192/512 px icons (needs a logo export from the owner).
+- [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
       301 from the server (so far only seen through a browser that may upgrade to
       https by itself).

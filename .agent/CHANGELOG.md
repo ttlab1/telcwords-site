@@ -150,3 +150,10 @@ commits. Record every title/description change with old and new text.
   "T" box: `.logo-block` in index.html, `.brand i` on all landing pages) now shows the same
   icon via `background:url(/favicon.svg?v=3)`. The first favicon push (8c119d4) had not
   deployed; this push re-sends everything. index.html game code byte-identical.
+
+## 2026-11-30 · technical-seo
+- `9f57df4`: 320 px overflow fixed — `.play.big` CTA wraps under 360 px (all 10 landing pages),
+  `td{overflow-wrap:anywhere}` on the B1 topic page. No text/title/description/H1 changes.
+  Sitemap lastmod 2026-11-30 (10 pages). index.html, .htaccess, robots.txt untouched.
+- Full audit: 0 self-check failures on 11 pages; no orphans; structured data unchanged.
+- NOT verified live: web fetch blocked (PROVENANCE_REQUIRED). Probe = 2026-11-30T09:49:20Z.
