@@ -159,3 +159,14 @@ commits. Record every title/description change with old and new text.
 - NOT verified live: web fetch blocked (PROVENANCE_REQUIRED). Probe = 2026-11-30T09:49:20Z.
 - Update ~10:20 UTC: verified live after the owner approved fetch (probe 09:49:20Z, sitemap 11 URLs with
   11-30, new manifest → favicon deploy also live). Plain URLs and first queries can return stale cached copies.
+
+## 2026-12-01 · content
+- `2b02937`: NEW https://telcwords.com/german-verbs-with-prepositions.html — 149 verbs/verb phrases with
+  preposition + case from the B2/C1 `WORDS` lists (Akk 77, Dat 72; auf+Akk 30, für+Akk 26, zu+Dat 16,
+  mit+Dat 15, von+Dat 9), plus 19 nouns/adjectives and 14 fixed phrases (182 rows, all matched to `WORDS`
+  by script). Guide: case rules with counted patterns, da-/wo- words, verb/noun pairs, FAQ (FAQPage),
+  Article + BreadcrumbList, search filter, CTAs /?level=c1 and /?level=b2.
+- Links: start.html Guides list; one sentence each in B2/C1 "How to learn" lists; footer row on all 10
+  other landing pages. No title/description/H1 changes on existing pages. Sitemap 12 URLs.
+  index.html untouched. deploy-check.txt = 2026-12-01T10:27:58Z.
+- NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main (2b02937).

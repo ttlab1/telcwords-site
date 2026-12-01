@@ -11,6 +11,8 @@ findings at the right place, and keep this file short and current.
       2026-11-27 and 2026-11-30: fetch blocked (PROVENANCE_REQUIRED) in unattended runs. 2026-11-30 the
       owner approved fetch live; 9f57df4 and the favicon deploy verified. Next unattended run shows
       whether the approval persists; if blocked again, report at once.
+      2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
+      scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
       fresh, unique query string and re-fetch before concluding a deploy failed.
 - [ ] index.html head: og:site_name, WebSite JSON-LD, theme-color; link to /start.html
@@ -35,8 +37,8 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-27 (`e87ad9c`): expanded `telc-exam-vocabulary-tips.html` (~305 → ~1,790 words;
       title/description/H1 changed, see changelog; judge from 2026-12-18).
 - [x] 2026-11-27 (`e87ad9c`): NEW `german-separable-verbs-list.html` (138 verbs A1–B1 by prefix).
-- [ ] Next verb page: verbs with prepositions (+ case) from the B2/C1 phrase entries in `WORDS`
-      (C1 has many "… auf (+ Akk.)" entries); check demand for "verben mit präpositionen liste".
+- [x] 2026-12-01 (`2b02937`): NEW `german-verbs-with-prepositions.html` (149 B2/C1 verbs by preposition
+      + case, 19 nouns/adj., 14 phrases). Watch impressions from ~2026-12-15.
 - [x] 2026-11-16 (`61073aa`): expanded `german-articles-der-die-das.html` (rules by
       ending counted on 2,391 nouns).
 - [x] 2026-11-16 (`806e72b`): `telc-b1-vocabulary-by-topic.html` (622 words, 10 topics
@@ -47,10 +49,11 @@ findings at the right place, and keep this file short and current.
 - [ ] Printable / PDF-friendly word list (query "wortschatz c1 deutsch liste pdf telc" at pos 9):
       e.g. a print stylesheet for level pages; check demand again first.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
-- [~] Verb pages per level: separable verbs done 2026-11-27; prepositions still open (above).
+- [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
       "to work something out figure out" lacks a slash; A2 `schlafengehen`
       stored as one word (standard: schlafen gehen).
+      C1 "den Run laut werden lassen nach (+ Dat.)" → should be "den Ruf …" (found 2026-12-01).
 - [ ] Exam explainer pages (format of each TELC level), facts verified on telc.net.
 
 ## Owner decisions
