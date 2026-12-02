@@ -170,3 +170,9 @@ commits. Record every title/description change with old and new text.
   other landing pages. No title/description/H1 changes on existing pages. Sitemap 12 URLs.
   index.html untouched. deploy-check.txt = 2026-12-01T10:27:58Z.
 - NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main (2b02937).
+
+## 2026-12-02 · distribution
+- No site changes. Report `.agent/reports/2026-12-02-distribution.md`: Show HN draft (plural-data angle) and
+  r/germanlearning draft (verbs with prepositions counts) for the owner to post; 5 new backlink targets
+  (Emory, UT Austin, UW Libraries, Bates, Mount Allison). GA4 28 days to 12-01: reddit 79 sessions
+  (63 % engaged), no reddit visits to the articles guide → 11-25 r/German draft probably not posted.

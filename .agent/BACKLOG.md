@@ -82,7 +82,14 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-25: 5 backlink targets given (UMich library guide, UMich Germanic portal,
       Hunter LibGuide, Tsimpliarakis cheat sheet, awesome-german). Do not repeat before
       2027-02 unless the owner reports a reply.
-- [ ] Next run: ask the owner/data whether the r/German post went out; measure it. Next hook:
+- [ ] 2026-12-02: no reddit visits to the articles guide yet → 11-25 r/German draft probably unposted.
+      Next run: ask the owner/data whether the r/German post went out; measure it. Next hook:
       B1 topic mode with a real excerpt from TOPICS.B1 (r/German at earliest 2026-12-23).
+- [x] 2026-12-02: drafts for Show HN (plural data) and r/germanlearning (verbs with prepositions).
+      Measure /german-verbs-with-prepositions.html reddit referrals and news.ycombinator.com referrals.
+- [x] 2026-12-02: 5 backlink targets (Emory German, UT Austin German program, UW Libraries guide,
+      Bates LibGuide, Mount Allison guide). Do not repeat before 2027-03 unless a reply comes.
+- [ ] Re-check hiteshsahu.com "Telc B1 Exam: Tips & Resources" (personal TELC B1 resource page; not fetchable 12-02).
+- [ ] Content suggestion: verbs page — note beruhen auf / bestehen auf (+ Dat.) outside our lists.
 - [ ] r/German wiki "Free interactive courses, exercises and tests" page: suggest via modmail.
 - [ ] Verify r/German and r/deutsch rules directly (reddit.com not fetchable in runs so far).
