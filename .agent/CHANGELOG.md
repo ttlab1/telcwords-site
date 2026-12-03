@@ -176,3 +176,21 @@ commits. Record every title/description change with old and new text.
   r/germanlearning draft (verbs with prepositions counts) for the owner to post; 5 new backlink targets
   (Emory, UT Austin, UW Libraries, Bates, Mount Allison). GA4 28 days to 12-01: reddit 79 sessions
   (63 % engaged), no reddit visits to the articles guide → 11-25 r/German draft probably not posted.
+
+## 2026-12-03 · analytics (also December monthly review)
+- Data: GSC 2026-11-04 – 12-01, GA4 11-05 – 12-02 (Windsor free plan, 30 days; halves method).
+  Report `.agent/reports/2026-12-03-analytics.md`.
+- `c7e0181`: start.html repositioned as the hub of all vocabulary lists (was a near-duplicate of the
+  home page's "trainer" metadata; start.html fell 6.0 → 19.1 while `/` held ~5.9).
+  Title old: `TELC German Vocabulary A1–C1: 6,224 Words, Free Trainer | TELC Words`
+  Title new: `TELC Vocabulary Lists A1–C1: All 6,224 German Words | TELC Words`
+  Description old: `Free TELC German vocabulary trainer for A1, A2, B1, B2 and C1. 6,224 words with English meanings, articles and a fast game to learn them.`
+  Description new: `All TELC German word lists in one place: A1, A2, B1, B2 and C1 with English and der/die/das, plus topic and verb lists and a free practice game.`
+  H1 old: `TELC German Vocabulary Trainer, A1 to C1`; new: `TELC Vocabulary Lists, A1 to C1`.
+  og/twitter title+description mirror the new text; hero paragraph rewritten; level links now
+  "Open the TELC B1 vocabulary list (2,098 words) →" etc.
+  Before (GSC 11-18 – 12-01): 14 impr, pos 19.1, 0 clicks (11-04 – 11-17: 22 / 6.0 / 1). Judge from 2026-12-24.
+- Same commit: anchor text `TELC <lv> vocabulary` → `TELC <lv> vocabulary list` on 62 links in 11 pages
+  (all five levels alike, so the A1/B1 title test is unaffected). Sitemap lastmod 2026-12-03 (11 pages).
+  index.html byte-identical. deploy-check.txt = 2026-12-03T12:55:58Z.
+- NOT verified live: web fetch PROVENANCE_REQUIRED (4th unattended run). Push confirmed on origin/main.

@@ -11,6 +11,7 @@ findings at the right place, and keep this file short and current.
       2026-11-27 and 2026-11-30: fetch blocked (PROVENANCE_REQUIRED) in unattended runs. 2026-11-30 the
       owner approved fetch live; 9f57df4 and the favicon deploy verified. Next unattended run shows
       whether the approval persists; if blocked again, report at once.
+      2026-12-03 analytics run: blocked again (4th unattended run).
       2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
       scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
@@ -46,8 +47,10 @@ findings at the right place, and keep this file short and current.
       per-topic queries; that would risk thin/duplicate pages.
 - [ ] A2 topic page with the same approach (after the B1 page shows impressions).
 - [ ] "How many words do you need for TELC A1/A2/B1/B2/C1" explainer.
-- [ ] Printable / PDF-friendly word list (query "wortschatz c1 deutsch liste pdf telc" at pos 9):
-      e.g. a print stylesheet for level pages; check demand again first.
+- [ ] PRIORITY (2026-12-03): Printable / PDF-friendly word lists. Demand confirmed: 3 of 28 visible
+      queries ask for a PDF ("telc b1 vocabulary list pdf" pos 32, "wortschatz c1 deutsch liste pdf telc"
+      pos 9, "telc almanca a2 kelime listesi pdf" pos 34). Start with a print stylesheet + "Print / save
+      as PDF" button on the five level pages (no new page); mention it in the intro text.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
 - [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
@@ -72,8 +75,18 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-26: monthly review: German/Turkish query data shown to the owner; recommended
       staying English-only. Optional: one English sentence per level page naming "Wortliste /
       Wortschatz" (needs the owner's OK). Repeat in the December monthly review.
-- [ ] start.html lost position (4.6 → 14.0) while `/` gained; check overlap of the two for
-      generic "telc vocabulary" queries before changing anything.
+- [x] 2026-12-03: December monthly review: German/Turkish data shown again (still tiny; "telc b2
+      wortschatz" B2 pos 5.75). Recommended staying English-only. Repeat in the January review.
+- [x] 2026-12-03 (`c7e0181`): start.html (pos 6.0 → 19.1) repositioned as "TELC Vocabulary Lists A1–C1"
+      hub, home stays the trainer; sitewide anchors "TELC <lv> vocabulary list". Judge from 2026-12-24.
+- [ ] Articles guide: 21-day lock ends 12-07. 47 impr at pos 16.7, 0 clicks (11-18 – 12-01); broad
+      "der die das" queries at 44–65. Judge in the 12-10 run; consider a title aimed at "der die das
+      rules/endings" (query "der die das endings" pos 5).
+- [ ] C1 list lost position (3.3 → 10.0, CTR 24 % → 9 %, 11-04–17 vs 11-18–12-01). Control page in the
+      A1/B1 test: do not change metadata before 12-17; watch.
+- [ ] GA4 engagement fell 54.6 % → 37.9 % from 11-23 (mostly direct/Germany and Google→`/` at 19 %).
+      Ask owner whether these are his own test visits; suggest a GA4 internal-traffic filter (his action).
+- [ ] Guide/grammar pages: 0 clicks in 28 days (articles, tips, topic, separable verbs, prepositions).
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
 
 ## Distribution
