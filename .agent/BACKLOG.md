@@ -12,6 +12,7 @@ findings at the right place, and keep this file short and current.
       owner approved fetch live; 9f57df4 and the favicon deploy verified. Next unattended run shows
       whether the approval persists; if blocked again, report at once.
       2026-12-03 analytics run: blocked again (4th unattended run).
+      2026-12-04 content run: blocked again (6th unattended run).
       2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
       scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
@@ -47,10 +48,11 @@ findings at the right place, and keep this file short and current.
       per-topic queries; that would risk thin/duplicate pages.
 - [ ] A2 topic page with the same approach (after the B1 page shows impressions).
 - [ ] "How many words do you need for TELC A1/A2/B1/B2/C1" explainer.
-- [ ] PRIORITY (2026-12-03): Printable / PDF-friendly word lists. Demand confirmed: 3 of 28 visible
-      queries ask for a PDF ("telc b1 vocabulary list pdf" pos 32, "wortschatz c1 deutsch liste pdf telc"
-      pos 9, "telc almanca a2 kelime listesi pdf" pos 34). Start with a print stylesheet + "Print / save
-      as PDF" button on the five level pages (no new page); mention it in the intro text.
+- [x] 2026-12-04 (`73e7f00`): printable / save-as-PDF lists on the five level pages (print stylesheet,
+      test-sheet mode, PDF section + FAQ). Demand was 3 "pdf" queries (B1 pos 32, A2 pos 34, C1 pos 9).
+      Judge from ~2026-12-18: those queries' positions + GA4 event `print_list`.
+- [ ] Print view for `telc-b1-vocabulary-by-topic.html` (needs its own print CSS; best as a per-topic
+      print button). Do it if `print_list` events show the level-page feature is used.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
 - [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry

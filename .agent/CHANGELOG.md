@@ -194,3 +194,13 @@ commits. Record every title/description change with old and new text.
   (all five levels alike, so the A1/B1 title test is unaffected). Sitemap lastmod 2026-12-03 (11 pages).
   index.html byte-identical. deploy-check.txt = 2026-12-03T12:55:58Z.
 - NOT verified live: web fetch PROVENANCE_REQUIRED (4th unattended run). Push confirmed on origin/main.
+
+## 2026-12-04 · content
+- `73e7f00`: printable / save-as-PDF word lists on the five level pages (no new page). New section
+  "Printable TELC <LV> word list (PDF)" (`#print`) with "Print / save as PDF" and "Print test sheet (English
+  hidden)" buttons; A4 print stylesheet (tables only, two columns, print title + independence footer);
+  search filter limits what prints; GA4 event `print_list`. Hero sentence links to #print; new FAQ
+  "Can I download the TELC <LV> word list as a PDF?" (visible + FAQPage). No title/description/H1 changes.
+  Word rows byte-identical; index.html untouched. Sitemap lastmod 2026-12-04 (5 pages).
+  deploy-check.txt = 2026-12-04T10:32:17Z.
+- NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.
