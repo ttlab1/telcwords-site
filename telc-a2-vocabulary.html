@@ -77,8 +77,35 @@ footer{border-top:1px solid var(--border);margin-top:44px;padding:24px 0 40px;fo
 footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom:6px}
 .sticky-play{display:none}
 @media(max-width:600px){h1{font-size:1.65rem}.sticky-play{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.5)}body{padding-bottom:76px}}
-:root{--ac:#14b8a6}main p a:not(.play),main li a:not(.play),main details a{text-decoration:underline;text-underline-offset:2px}a:focus-visible,summary:focus-visible,#q:focus-visible{outline:2px solid var(--ac);outline-offset:2px}td{overflow-wrap:anywhere}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://telcwords.com/"}, {"@type": "ListItem", "position": 2, "name": "TELC vocabulary", "item": "https://telcwords.com/start.html"}, {"@type": "ListItem", "position": 3, "name": "TELC A2 vocabulary", "item": "https://telcwords.com/telc-a2-vocabulary.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between A1 and A2 vocabulary?", "acceptedAnswer": {"@type": "Answer", "text": "A1 covers survival German: greetings, numbers, food, family. A2 adds routine situations such as work, health, travel and plans, with more verbs and connecting words."}}, {"@type": "Question", "name": "How many A2 words are in the trainer?", "acceptedAnswer": {"@type": "Answer", "text": "TELC Words contains 1,049 A2 entries, all listed on this page with English meanings."}}, {"@type": "Question", "name": "Can I practise on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The trainer is built mobile-first and runs in any modern browser with no download or account."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "TELC A2 German vocabulary", "numberOfItems": 1049, "url": "https://telcwords.com/telc-a2-vocabulary.html"}</script>
+:root{--ac:#14b8a6}main p a:not(.play),main li a:not(.play),main details a{text-decoration:underline;text-underline-offset:2px}a:focus-visible,summary:focus-visible,#q:focus-visible{outline:2px solid var(--ac);outline-offset:2px}td{overflow-wrap:anywhere}
+.printbar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 8px}
+.pbtn{background:var(--s1);border:1.5px solid var(--border);color:var(--text);font:inherit;font-weight:700;font-size:.92rem;border-radius:12px;padding:10px 16px;cursor:pointer}
+.pbtn:hover{border-color:var(--ac)}.pbtn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.print-only{display:none}
+@media print{
+@page{size:A4;margin:12mm 11mm}
+html,body{background:#fff!important;color:#000!important;font-size:9pt;line-height:1.25;padding:0!important}
+header.top,footer,.sticky-play,main>*:not(.grp):not(.print-only){display:none!important}
+.print-only{display:block!important}
+.print-head{font-family:Georgia,serif;font-size:13pt;font-weight:700;margin:0 0 1mm}
+.print-sub{font-size:8pt;color:#333!important;margin:0 0 3mm}
+.print-foot{font-size:7.5pt;color:#333!important;margin-top:4mm;border-top:.5pt solid #999;padding-top:2mm}
+main.wrap{max-width:none;padding:0;columns:2;column-gap:7mm}
+.print-head,.print-sub,.print-foot{column-span:all}
+.grp{break-inside:auto}
+.letter-h{color:#000!important;font-size:11pt;margin:2.5mm 0 1mm;break-after:avoid}
+table{font-size:8.6pt}thead{display:none}
+td{padding:.55mm 1mm;border-bottom:.4pt solid #ccc;color:#000!important}
+tr{break-inside:avoid}
+td:first-child{width:9mm!important}
+td.de{font-weight:700}
+.art{background:none!important;color:#000!important;padding:0;min-width:0;font-size:8pt;font-weight:700;text-align:left}
+.art.der{color:#1d4ed8!important}.art.die{color:#be185d!important}.art.das{color:#15803d!important}
+.art.v,.art.adj,.art.pl{color:#555!important;font-weight:400}
+body.testsheet td:nth-child(3){color:transparent!important;border-bottom:.4pt dotted #777}
+a{color:#000!important;text-decoration:none!important}
+}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://telcwords.com/"}, {"@type": "ListItem", "position": 2, "name": "TELC vocabulary", "item": "https://telcwords.com/start.html"}, {"@type": "ListItem", "position": 3, "name": "TELC A2 vocabulary", "item": "https://telcwords.com/telc-a2-vocabulary.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between A1 and A2 vocabulary?", "acceptedAnswer": {"@type": "Answer", "text": "A1 covers survival German: greetings, numbers, food, family. A2 adds routine situations such as work, health, travel and plans, with more verbs and connecting words."}}, {"@type": "Question", "name": "How many A2 words are in the trainer?", "acceptedAnswer": {"@type": "Answer", "text": "TELC Words contains 1,049 A2 entries, all listed on this page with English meanings."}}, {"@type": "Question", "name": "Can I practise on my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The trainer is built mobile-first and runs in any modern browser with no download or account."}}, {"@type": "Question", "name": "Can I download the TELC A2 word list as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Use the “Print / save as PDF” button above the list and choose “Save as PDF” as the printer. You get all 1,049 words in a compact two-column layout, or a test sheet with the English meanings left blank. It is free and needs no sign-up."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "TELC A2 German vocabulary", "numberOfItems": 1049, "url": "https://telcwords.com/telc-a2-vocabulary.html"}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -91,7 +118,7 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom
 <span class="badge">A2 · Elementary</span>
 <h1>TELC A2 German Vocabulary List: 1,049 Words with English</h1>
 <p>At telc Deutsch A2 you move from single phrases to short connected texts: describing your day, talking about the past, making plans and handling routine tasks like appointments, shopping and travel. The vocabulary grows into work, leisure, health and services.</p>
-<p>Below is the full A2 word list used in TELC Words, with English meanings and the article for every noun. Search it, scan it by letter, then play it as a quick-fire game with a timer, streaks and bonus rounds to make the words stick.</p>
+<p>Below is the full A2 word list used in TELC Words, with English meanings and the article for every noun. Search it, scan it by letter, <a href="#print">print it or save it as a PDF</a>, then play it as a quick-fire game with a timer, streaks and bonus rounds to make the words stick.</p>
 <div class="cta"><a class="play big" href="/?level=a2">▶ Practise TELC A2 words now</a><small>Free · no sign-up · works on your phone</small></div>
 </section>
 
@@ -104,6 +131,14 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom
 <ul><li>Learn verbs with a short example, such as &quot;einen Termin machen&quot; instead of only &quot;machen&quot;.</li><li>Many new A2 verbs are separable, such as abholen, einsteigen and herunterladen. The <a href="/german-separable-verbs-list.html">separable verbs list</a> groups all of them by prefix and explains the word order.</li><li>Group words by topic (travel, health, work). Related words are easier to recall together.</li><li>Use the streak mechanic: aim for answers without hesitation. Fast recall is what helps in the speaking part.</li><li>Mix in A1 words from time to time to keep the basics sharp.</li></ul>
 <p>Colour code used on this page and in the game: <span class="art der">der</span> masculine, <span class="art die">die</span> feminine, <span class="art das">das</span> neuter.</p>
 
+<h2 id="print">Printable TELC A2 word list (PDF)</h2>
+<p>Prefer paper, or want the list on your tablet as a file? The buttons below open your browser's print window with an ink-saving layout made for this list: black text on white, two compact columns, the article in front of every noun and nothing else on the page. To get a PDF instead of paper, choose <b>Save as PDF</b> (on Windows also <b>Microsoft Print to PDF</b>) as the printer. All 1,049 words of the TELC A2 list fit on about 11 A4 pages.</p>
+<p>The <b>test sheet</b> prints the same list with the English meanings left blank: write them in yourself, then check your answers against this page. Smaller sheets work better than one big one, so type a word into the search box below first: only the matching words are printed, for example every word that contains &quot;arbeit&quot;.</p>
+<div class="printbar"><button type="button" class="pbtn" data-print="full">🖨 Print / save as PDF</button><button type="button" class="pbtn" data-print="test">✍ Print test sheet (English hidden)</button></div>
+<p class="note">On a phone: tap the button, then pick &quot;Save as PDF&quot; or &quot;Print&quot; in the share or print menu.</p>
+
+<p class="print-only print-head">TELC A2 vocabulary list: German–English</p>
+<p class="print-only print-sub" id="print-sub"><span id="print-n">All 1,049 words</span> · der = masculine, die = feminine, das = neuter · telcwords.com/telc-a2-vocabulary.html</p>
 <h2 id="list">Full TELC A2 vocabulary list</h2>
 <input id="q" type="search" placeholder="Search German or English… (e.g. Arzt, doctor)" aria-label="Search the A2 word list" autocomplete="off">
 <p class="note" id="count">Showing all 1,049 words.</p>
@@ -133,11 +168,13 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom
 <section class="grp"><h3 class="letter-h" id="l-W">W</h3><table><thead><tr><th style="width:64px">Type</th><th>German</th><th>English</th></tr></thead><tbody><tr><td></td><td class="de">während</td><td>during</td></tr><tr><td><span class="art v">verb</span></td><td class="de">wandern</td><td>to hike</td></tr><tr><td><span class="art der">der</span></td><td class="de">Wanderschuh</td><td>hiking shoe</td></tr><tr><td><span class="art die">die</span></td><td class="de">Wärmflasche</td><td>hot-water bottle</td></tr><tr><td><span class="art die">die</span></td><td class="de">Webseite</td><td>website</td></tr><tr><td><span class="art der">der</span></td><td class="de">Weckdienst</td><td>alarm call</td></tr><tr><td><span class="art der">der</span></td><td class="de">Wecker</td><td>alarm clock</td></tr><tr><td></td><td class="de">wegen</td><td>because of</td></tr><tr><td><span class="art v">verb</span></td><td class="de">weggehen</td><td>to go away</td></tr><tr><td><span class="art v">verb</span></td><td class="de">weglaufen</td><td>to run away</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">weiblich</td><td>female</td></tr><tr><td></td><td class="de">weil</td><td>because</td></tr><tr><td><span class="art die">die</span></td><td class="de">Weiterbildung</td><td>further training</td></tr><tr><td></td><td class="de">weiterhin</td><td>still / furthermore</td></tr><tr><td><span class="art die">die</span></td><td class="de">Welt</td><td>world</td></tr><tr><td></td><td class="de">wenig</td><td>little / few</td></tr><tr><td><span class="art die">die</span></td><td class="de">Werbeagentur</td><td>advertising agency</td></tr><tr><td><span class="art der">der</span></td><td class="de">Werbeflyer</td><td>promotional flyer</td></tr><tr><td><span class="art der">der</span></td><td class="de">Werbetexter</td><td>copywriter</td></tr><tr><td><span class="art die">die</span></td><td class="de">Werbung</td><td>advertising</td></tr><tr><td><span class="art v">verb</span></td><td class="de">werfen</td><td>to throw</td></tr><tr><td><span class="art die">die</span></td><td class="de">Wettervorhersage</td><td>weather forecast</td></tr><tr><td><span class="art v">verb</span></td><td class="de">wiederholen</td><td>to repeat</td></tr><tr><td></td><td class="de">wirklich</td><td>really</td></tr><tr><td><span class="art die">die</span></td><td class="de">Wirtschaft</td><td>economy</td></tr><tr><td></td><td class="de">wohl</td><td>probably / well</td></tr><tr><td><span class="art die">die</span></td><td class="de">Wohngemeinschaft</td><td>shared flat</td></tr><tr><td><span class="art die">die</span></td><td class="de">Wohnungsbesichtigung</td><td>flat viewing</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">wunderbar</td><td>wonderful</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">wundervoll</td><td>wonderful</td></tr><tr><td><span class="art der">der</span></td><td class="de">Wunsch</td><td>wish</td></tr><tr><td><span class="art das">das</span></td><td class="de">Würstchen</td><td>sausage</td></tr></tbody></table></section>
 <section class="grp"><h3 class="letter-h" id="l-Y">Y</h3><table><thead><tr><th style="width:64px">Type</th><th>German</th><th>English</th></tr></thead><tbody><tr><td><span class="art das">das</span></td><td class="de">Yoga</td><td>yoga</td></tr></tbody></table></section>
 <section class="grp"><h3 class="letter-h" id="l-Z">Z</h3><table><thead><tr><th style="width:64px">Type</th><th>German</th><th>English</th></tr></thead><tbody><tr><td><span class="art der">der</span></td><td class="de">Zähler</td><td>meter / counter</td></tr><tr><td><span class="art der">der</span></td><td class="de">Zahlungsempfänger</td><td>payee</td></tr><tr><td><span class="art das">das</span></td><td class="de">Zeitmanagement</td><td>time management</td></tr><tr><td><span class="art die">die</span></td><td class="de">Zeitschrift</td><td>magazine</td></tr><tr><td><span class="art der">der</span></td><td class="de">Zeitungsartikel</td><td>newspaper article</td></tr><tr><td></td><td class="de">zeitweise</td><td>at times</td></tr><tr><td><span class="art das">das</span></td><td class="de">Zertifikat</td><td>certificate</td></tr><tr><td><span class="art der">der</span></td><td class="de">Zeuge</td><td>witness</td></tr><tr><td><span class="art das">das</span></td><td class="de">Zeugnis</td><td>school report</td></tr><tr><td><span class="art der">der</span></td><td class="de">Zoo</td><td>zoo</td></tr><tr><td><span class="art v">verb</span></td><td class="de">zubereiten</td><td>to prepare</td></tr><tr><td><span class="art die">die</span></td><td class="de">Zucchini</td><td>zucchini</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">zufrieden</td><td>satisfied</td></tr><tr><td><span class="art der">der</span></td><td class="de">Zugang</td><td>access</td></tr><tr><td><span class="art v">verb</span></td><td class="de">zuhören</td><td>to listen</td></tr><tr><td><span class="art die">die</span></td><td class="de">Zulassungsstelle</td><td>vehicle registration office</td></tr><tr><td></td><td class="de">zuletzt</td><td>lastly</td></tr><tr><td><span class="art v">verb</span></td><td class="de">zurückgeben</td><td>to give back</td></tr><tr><td><span class="art v">verb</span></td><td class="de">zuschauen</td><td>to watch</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">zuständig</td><td>responsible</td></tr><tr><td><span class="art adj">adj</span></td><td class="de">zuverlässig</td><td>reliable</td></tr><tr><td></td><td class="de">zuzüglich</td><td>plus / in addition</td></tr><tr><td></td><td class="de">zwischendurch</td><td>in between</td></tr></tbody></table></section>
+<p class="print-only print-foot">TELC Words (telcwords.com) is an independent practice tool, not affiliated with telc gGmbH; this is not an official exam document. Practise these words free: telcwords.com/?level=a2</p>
+
 
 <div class="cta"><a class="play big" href="/?level=a2">▶ Practise TELC A2 words now</a></div>
 
 <h2>TELC A2 vocabulary: frequently asked questions</h2>
-<details><summary>What is the difference between A1 and A2 vocabulary?</summary><p>A1 covers survival German: greetings, numbers, food, family. A2 adds routine situations such as work, health, travel and plans, with more verbs and connecting words.</p></details><details><summary>How many A2 words are in the trainer?</summary><p>TELC Words contains 1,049 A2 entries, all listed on this page with English meanings.</p></details><details><summary>Can I practise on my phone?</summary><p>Yes. The trainer is built mobile-first and runs in any modern browser with no download or account.</p></details>
+<details><summary>What is the difference between A1 and A2 vocabulary?</summary><p>A1 covers survival German: greetings, numbers, food, family. A2 adds routine situations such as work, health, travel and plans, with more verbs and connecting words.</p></details><details><summary>How many A2 words are in the trainer?</summary><p>TELC Words contains 1,049 A2 entries, all listed on this page with English meanings.</p></details><details><summary>Can I practise on my phone?</summary><p>Yes. The trainer is built mobile-first and runs in any modern browser with no download or account.</p></details><details><summary>Can I download the TELC A2 word list as a PDF?</summary><p>Yes. Use the “Print / save as PDF” button above the list and choose “Save as PDF” as the printer. You get all 1,049 words in a compact two-column layout, or a test sheet with the English meanings left blank. It is free and needs no sign-up.</p></details>
 
 <h2>Other levels</h2>
 <div class="cards"><a class="card" style="--c:#22c55e" href="/telc-a1-vocabulary.html"><b>A1</b><span>1,099 words</span></a><a class="card" style="--c:#8b5cf6" href="/telc-b1-vocabulary.html"><b>B1</b><span>2,098 words</span></a><a class="card" style="--c:#f97316" href="/telc-b2-vocabulary.html"><b>B2</b><span>714 words</span></a><a class="card" style="--c:#ef4444" href="/telc-c1-vocabulary.html"><b>C1</b><span>1,264 words</span></a></div>
@@ -153,6 +190,20 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom
   grps.forEach(function(g){g.style.display=[].some.call(g.querySelectorAll('tbody tr'),function(r){return r.style.display!=='none';})?'':'none';});
   c.textContent=v?('Showing '+shown+' of '+total+' words.'):('Showing all '+total+' words.');
  });
+})();
+</script>
+<script>
+(function(){
+ var sub=document.getElementById('print-n'),q=document.getElementById('q'),base=sub.textContent;
+ function go(mode){
+  var v=q.value.trim(),n=[].filter.call(document.querySelectorAll('.grp tbody tr'),function(r){return r.style.display!=='none';}).length;
+  sub.textContent=(v?('Words matching "'+v+'": '+n):base)+(mode==='test'?' · Test sheet: write the English meaning on each line':'');
+  document.body.classList.toggle('testsheet',mode==='test');
+  if(window.gtag)gtag('event','print_list',{level:'a2',print_mode:mode,filtered:v?'yes':'no'});
+  window.print();
+ }
+ [].forEach.call(document.querySelectorAll('[data-print]'),function(b){b.addEventListener('click',function(){go(b.getAttribute('data-print'));});});
+ window.addEventListener('afterprint',function(){document.body.classList.remove('testsheet');sub.textContent=base;});
 })();
 </script>
 <footer><div class="wrap">
