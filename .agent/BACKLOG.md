@@ -13,13 +13,13 @@ findings at the right place, and keep this file short and current.
       whether the approval persists; if blocked again, report at once.
       2026-12-03 analytics run: blocked again (4th unattended run).
       2026-12-04 content run: blocked again (6th unattended run).
-      2026-12-07 technical-seo run: blocked again; nothing verified live since 2026-11-30.
+      2026-12-07 technical-seo run: blocked again; then verified live
+      once the owner replied. Use `?v=<commit>`; ignore results marked "stored copy".
       2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
       scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
       fresh, unique query string and re-fetch before concluding a deploy failed.
-- [ ] index.html head: og:site_name, WebSite JSON-LD, theme-color; links to /start.html and the two verb pages
-      (only in a run that can verify live).
+- [x] 2026-12-07 (`a8f115a`): index.html head tags, WebSite JSON-LD, links to start.html + two verb pages.
 - [x] 2026-11-30 (`9f57df4`): 320 px overflow fixed (big CTA wraps ≤360 px; topic-table cells wrap).
 - [x] 2026-12-07 (`13e5768`): violet link contrast raised to ≥4.5:1 on 7 landing pages.
 - [ ] Proposal: contrast of white text on article badges (das 2.28, die 3.53, der 3.68), A1/A2 level badges

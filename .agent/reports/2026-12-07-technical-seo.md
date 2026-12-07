@@ -33,3 +33,17 @@ Owner check: https://telcwords.com/deploy-check.txt should read
 - Owner proposals, not changed: article badge contrast (white on das 2.28, die 3.53, der 3.68); level
   badges on the separable verbs page (A1 3.30, A2 3.74); muted text on the home page (3.35–3.71);
   viewport user-scalable=no. Bing Webmaster Tools needs the owner.
+
+## Update ~12:30 UTC: verified live, home page items done (owner present, fetch approved)
+Supersedes the "not verified" section and the first "Not done" item above.
+- Before the second push, deploy-check.txt showed `2026-12-07T09:47:51Z` (`13e5768` live).
+- `a8f115a`: index.html gets og:site_name, theme-color, WebSite JSON-LD, and links to /start.html and the two
+  verb pages. From the GAME comment to the end of the file (326,040 bytes, all game scripts) byte-identical.
+  Local test: game starts via /?level=a1&mode=articles, no JS errors, page scrolls to its end.
+- Live after the push: deploy-check.txt = `2026-12-07T12:30:04Z`; sitemap 12 URLs with the right dates; home shows
+  the 3 new links; start.html has the 12-03 title/H1; B1 list has the 12-04 print section and buttons; B1 topics,
+  tips, articles and both verb pages current. A1, A2, B2, C1 lists not fetched. Head tags/CSS are not visible
+  through fetch; they are in the same deploys.
+- Fetch caveat: results marked "stored copy" are old tool-cache copies; `?t=…` often returned them,
+  `?v=<commit>` returned fresh pages.
+- Still open: http→https 301 check, file-deletion probe, owner proposals.

@@ -211,3 +211,6 @@ commits. Record every title/description change with old and new text.
   index.html, .htaccess, robots.txt untouched. deploy-check.txt = 2026-12-07T09:47:51Z.
 - Repo audit of 12 pages: no failures beyond the known index.html head gaps.
 - NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.
+- Update ~12:30 UTC, `a8f115a`: index.html head (og:site_name, theme-color, WebSite JSON-LD) + home links to
+  start.html, separable verbs, verbs with prepositions; game code byte-identical. Sitemap root lastmod 12-07.
+  deploy-check.txt = 2026-12-07T12:30:04Z. Both 12-07 pushes and the 12-01/03/04 work verified live (owner approved fetch).
