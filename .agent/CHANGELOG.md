@@ -204,3 +204,10 @@ commits. Record every title/description change with old and new text.
   Word rows byte-identical; index.html untouched. Sitemap lastmod 2026-12-04 (5 pages).
   deploy-check.txt = 2026-12-04T10:32:17Z.
 - NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.
+
+## 2026-12-07 · technical-seo
+- `13e5768`: link colour #8b5cf6 → #a78bfa on 7 violet landing pages (contrast now ≥4.5:1; was 3.57–4.07 on
+  chips/CTA boxes). No text/title/description/H1 changes. Sitemap lastmod 2026-12-07 (7 pages).
+  index.html, .htaccess, robots.txt untouched. deploy-check.txt = 2026-12-07T09:47:51Z.
+- Repo audit of 12 pages: no failures beyond the known index.html head gaps.
+- NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.
