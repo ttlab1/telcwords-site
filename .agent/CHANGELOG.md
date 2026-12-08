@@ -214,3 +214,11 @@ commits. Record every title/description change with old and new text.
 - Update ~12:30 UTC, `a8f115a`: index.html head (og:site_name, theme-color, WebSite JSON-LD) + home links to
   start.html, separable verbs, verbs with prepositions; game code byte-identical. Sitemap root lastmod 12-07.
   deploy-check.txt = 2026-12-07T12:30:04Z. Both 12-07 pushes and the 12-01/03/04 work verified live (owner approved fetch).
+
+## 2026-12-08 · content
+- `bf499b7`: NEW https://telcwords.com/german-noun-plurals.html — plural rules tested on 1,654 nouns (five steps give
+  75% correct; die 94%, der 60%, das 60%) + 937 A1–A2 nouns with article, plural, English; search, print/PDF, test sheet.
+- Links: start, A1, A2, articles guide, tips (body) + footer of all 11 other landing pages; duplicate footer link removed on the
+  verbs-with-prepositions page. No existing title/description/H1 changed. index.html untouched. Sitemap 13 URLs.
+  deploy-check.txt = 2026-12-08T10:32:18Z.
+- NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.

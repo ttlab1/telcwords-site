@@ -15,6 +15,7 @@ findings at the right place, and keep this file short and current.
       2026-12-04 content run: blocked again (6th unattended run).
       2026-12-07 technical-seo run: blocked again; then verified live
       once the owner replied. Use `?v=<commit>`; ignore results marked "stored copy".
+      2026-12-08 content run: blocked again; `bf499b7` not verified live.
       2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
       scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
@@ -49,6 +50,9 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-11-16 (`806e72b`): `telc-b1-vocabulary-by-topic.html` (622 words, 10 topics
       on one page). Do not split into per-topic pages unless Search Console shows
       per-topic queries; that would risk thin/duplicate pages.
+- [x] 2026-12-08 (`bf499b7`): NEW `german-noun-plurals.html` (rules + 937 A1–A2 nouns). Watch impressions from
+      ~2026-12-22. Its table and counts must stay in sync with `WORDS`/`PLURALS`.
+- [ ] Home page link to `german-noun-plurals.html` (technical-seo run, when live checks work).
 - [ ] A2 topic page with the same approach (after the B1 page shows impressions).
 - [ ] "How many words do you need for TELC A1/A2/B1/B2/C1" explainer.
 - [x] 2026-12-04 (`73e7f00`): printable / save-as-PDF lists on the five level pages (print stylesheet,
