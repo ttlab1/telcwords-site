@@ -111,7 +111,13 @@ findings at the right place, and keep this file short and current.
       Measure /german-verbs-with-prepositions.html reddit referrals and news.ycombinator.com referrals.
 - [x] 2026-12-02: 5 backlink targets (Emory German, UT Austin German program, UW Libraries guide,
       Bates LibGuide, Mount Allison guide). Do not repeat before 2027-03 unless a reply comes.
-- [ ] Re-check hiteshsahu.com "Telc B1 Exam: Tips & Resources" (personal TELC B1 resource page; not fetchable 12-02).
 - [ ] Content suggestion: verbs page — note beruhen auf / bestehen auf (+ Dat.) outside our lists.
 - [ ] r/German wiki "Free interactive courses, exercises and tests" page: suggest via modmail.
 - [ ] Verify r/German and r/deutsch rules directly (reddit.com not fetchable in runs so far).
+- [x] 2026-12-09: drafts r/German (noun plurals; replaces the unposted 11-25 draft) and r/lernen_german (B1 offices
+      topic + test sheets). 11-25 / 12-02 drafts show no traffic → probably unposted. Measure reddit referrals to
+      /german-noun-plurals.html and topic deep link next run. Next r/German not before 2026-12-23.
+- [x] 2026-12-09: 3 backlink targets (Uni Marburg Sprachenzentrum, Bildungsserver "Online-Portale zum Deutsch lernen",
+      Stadt Oldenburg "Deutsch lernen"). Do not repeat before 2027-03 unless a reply comes.
+- [x] 2026-12-09: hiteshsahu.com page not found again → dropped. Avoid "pad"/hedgedoc spam pages (link schemes).
+- [ ] ChatGPT referrals (5 in 28 days, 4 to start.html, all engaged): watch; keep start.html the clear list hub.

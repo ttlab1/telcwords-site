@@ -222,3 +222,11 @@ commits. Record every title/description change with old and new text.
   verbs-with-prepositions page. No existing title/description/H1 changed. index.html untouched. Sitemap 13 URLs.
   deploy-check.txt = 2026-12-08T10:32:18Z.
 - NOT verified live: web fetch PROVENANCE_REQUIRED again. Push confirmed on origin/main.
+
+## 2026-12-09 · distribution
+- No site changes. Report `.agent/reports/2026-12-09-distribution.md`.
+- GA4 11-11 – 12-08: reddit 97 sessions (56 % engaged), google 113, direct 106, bing 21, chatgpt.com 5 (4 on start.html).
+  No reddit/HN sessions on the pages promoted by the 11-25 / 12-02 drafts → those drafts are probably unposted.
+- Drafts for the owner: r/German (plural rules on 1,654 nouns; replaces the 11-25 draft), r/lernen_german
+  (B1 offices topic + paper test sheets). Backlink targets: Uni Marburg Sprachenzentrum, Bildungsserver adult
+  portal page, Stadt Oldenburg "Deutsch lernen".
