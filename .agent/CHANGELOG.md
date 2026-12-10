@@ -246,3 +246,9 @@ commits. Record every title/description change with old and new text.
   (`/`, articles guide). deploy-check.txt = 2026-12-10T12:56:13Z.
 - Live: home page verified (new link present) via a WebSearch result link; direct fetches still PROVENANCE_REQUIRED;
   articles page returned only a stale stored copy → lookup not verified live.
+
+## 2026-12-10 · distribution (owner follow-up)
+- Owner instructed that the agent publishes outreach itself. PLAYBOOK rule 2.5 and §7 distribution updated (limits listed there).
+- Sent from turguttulu@gmail.com: Uni Marburg Sprachenzentrum (sz@staff.uni-marburg.de), Bildungsserver/DIPF
+  (d.hirschmann@dipf.de), Stadt Oldenburg (deutschlernen@stadt-oldenburg.de).
+- Reddit drafts not posted: no browser with the owner's Reddit session in this cloud run.

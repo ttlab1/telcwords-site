@@ -132,5 +132,8 @@ findings at the right place, and keep this file short and current.
       /german-noun-plurals.html and topic deep link next run. Next r/German not before 2026-12-23.
 - [x] 2026-12-09: 3 backlink targets (Uni Marburg Sprachenzentrum, Bildungsserver "Online-Portale zum Deutsch lernen",
       Stadt Oldenburg "Deutsch lernen"). Do not repeat before 2027-03 unless a reply comes.
+      2026-12-10: all three emails SENT by the agent from turguttulu@gmail.com (owner's instruction). Check replies next run.
+- [ ] 2026-12-10: r/German and r/lernen_german drafts of 12-09 NOT posted: no browser with the owner's Reddit session
+      in cloud runs. Needs the owner to turn on "Require this computer" for the distribution task (desktop app).
 - [x] 2026-12-09: hiteshsahu.com page not found again → dropped. Avoid "pad"/hedgedoc spam pages (link schemes).
 - [ ] ChatGPT referrals (5 in 28 days, 4 to start.html, all engaged): watch; keep start.html the clear list hub.

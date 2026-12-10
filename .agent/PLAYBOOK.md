@@ -47,8 +47,14 @@ hosting panel any more: this repository is the only way the site changes.
 4. The site language is English. Do not create pages in other languages and do not
    add a language switcher unless this playbook is changed to say so.
 5. No paid advertising, no purchases, no account creation, no accepting terms on the
-   owner's behalf, no posting or messaging anywhere (Reddit, Facebook, X, email,
-   forums, directories). Outreach material is drafted for the owner to post himself.
+   owner's behalf. Since 2026-12-10 (owner's explicit instruction) the distribution agent
+   publishes its own outreach: it sends backlink emails from the owner's Gmail (Gmail
+   connector) and posts community drafts itself when a browser with the owner's signed-in
+   session is available. Limits: read the community's current rules first and skip it if
+   they forbid the post; disclose that the owner made the site; at most one post per
+   community per week; never reply to or argue with commenters; never contact the same
+   target twice without a reply; record every sent email and post (date, target, link) in
+   the report. Other agents still post or message nowhere.
 6. Never claim affiliation with telc gGmbH or imitate its branding. The site is an
    independent practice tool. Do not copy text from telc materials, other sites or
    books; write original explanations.
@@ -193,7 +199,9 @@ the previous month, judge which earlier changes worked, re-prioritise the backlo
 and present the owner the German/Turkish-language query data with a recommendation.
 
 ### distribution (weekly)
-No posting. Produce, for the owner to publish himself: one or two ready-to-post
+Publishes itself within rule 2.5 (emails via Gmail; community posts only through a browser
+with the owner's signed-in session; if no such browser is available, the drafts go to the
+owner in the report). Produce and publish: one or two ready-to-post
 drafts tailored to a specific community and its rules (r/German, r/languagelearning,
 r/deutsch, TELC exam Facebook groups, relevant forums), built around something
 useful and new on the site rather than a bare link, plus a short list of concrete
