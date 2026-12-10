@@ -230,3 +230,19 @@ commits. Record every title/description change with old and new text.
 - Drafts for the owner: r/German (plural rules on 1,654 nouns; replaces the 11-25 draft), r/lernen_german
   (B1 offices topic + paper test sheets). Backlink targets: Uni Marburg Sprachenzentrum, Bildungsserver adult
   portal page, Stadt Oldenburg "Deutsch lernen".
+
+## 2026-12-10 · analytics
+- Data: GSC 2026-11-11 – 12-08, GA4 11-12 – 12-09 (halves method). Report `.agent/reports/2026-12-10-analytics.md`.
+- `9e5be3d`: articles guide gets an **article lookup** (`#lookup`, 2,420 nouns from `WORDS` in new `data/articles.tsv`,
+  lazy-loaded; GA4 event `article_lookup`) + intro link. Reason: its 5–20 queries are look-ups ("termin artikel in german",
+  "der die das eltern", "der die das words list"); 21-day lock ended 12-07.
+  Title old: `German Articles der, die, das: Rules by Ending | TELC Words`
+  Title new: `Der, Die, Das Rules + Article Lookup for 2,420 Nouns | TELC Words`
+  Description old: `Which endings mean der, die or das? We counted 2,394 nouns from our TELC A1–C1 word lists. See how reliable each rule is, plus the key exceptions.`
+  Description new: `Der, die or das? Look up the article of 2,420 German nouns from TELC A1–C1, and learn which ending rules really work, tested on our word lists.`
+  H1 old: `German Articles der, die, das: Rules by Ending`; new: `Der, Die, Das: German Article Rules and Noun Lookup`.
+  og/twitter/Article JSON-LD mirror it; dateModified 2026-12-10. Before (GSC 11-25 – 12-08): 88 impr, pos 16.4, 0 clicks. Judge from 2026-12-31.
+- Same commit: index.html home link list + "Noun plurals list"; game section byte-identical (cmp). Sitemap lastmod 12-10
+  (`/`, articles guide). deploy-check.txt = 2026-12-10T12:56:13Z.
+- Live: home page verified (new link present) via a WebSearch result link; direct fetches still PROVENANCE_REQUIRED;
+  articles page returned only a stale stored copy → lookup not verified live.
