@@ -61,8 +61,10 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-04 (`73e7f00`): printable / save-as-PDF lists on the five level pages (print stylesheet,
       test-sheet mode, PDF section + FAQ). Demand was 3 "pdf" queries (B1 pos 32, A2 pos 34, C1 pos 9).
       Judge from ~2026-12-18: those queries' positions + GA4 event `print_list`.
-- [ ] Print view for `telc-b1-vocabulary-by-topic.html` (needs its own print CSS; best as a per-topic
-      print button). NOW JUSTIFIED: 16 `print_list` events 12-04 – 12-09 (analytics 12-10).
+- [x] 2026-12-11 (`520a647`): print/PDF on `telc-b1-vocabulary-by-topic.html` (topic chooser + per-topic button, test sheet,
+      GA4 `print_list` level `b1-topics`). Judge use from ~2026-12-25.
+- [x] 2026-12-11 (`520a647`): NEW `german-connectors-list.html` (43 A1–B1 connectors by word order, opinion phrases, self-test).
+      Watch impressions from ~2026-12-25. Tables copy `WORDS` meanings verbatim: regenerate if connector entries change.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
 - [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
@@ -70,6 +72,8 @@ findings at the right place, and keep this file short and current.
       stored as one word (standard: schlafen gehen).
       C1 "den Run laut werden lassen nach (+ Dat.)" → should be "den Ruf …" (found 2026-12-01).
 - [ ] Exam explainer pages (format of each TELC level), facts verified on telc.net.
+      2026-12-11: telc's own practice-test PDFs on shop.telc.net are fetchable (as stored copies) and give part names, times
+      and scoring for telc Deutsch B1 → good base for a "telc Deutsch B1 exam format" page.
 
 ## Owner decisions
 - [x] 2026-11-16: owner approved; 21 `WORDS` entries corrected (see changelog).

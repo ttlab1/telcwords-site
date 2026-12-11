@@ -252,3 +252,14 @@ commits. Record every title/description change with old and new text.
 - Sent from turguttulu@gmail.com: Uni Marburg Sprachenzentrum (sz@staff.uni-marburg.de), Bildungsserver/DIPF
   (d.hirschmann@dipf.de), Stadt Oldenburg (deutschlernen@stadt-oldenburg.de).
 - Reddit drafts not posted: no browser with the owner's Reddit session in this cloud run.
+
+## 2026-12-11 · content
+- `520a647`: NEW https://telcwords.com/german-connectors-list.html — 43 A1–B1 connectors from `WORDS` in three word-order groups
+  + two-part connectors, mix-ups, prepositions, opinion phrases B1–C1, self-test, FAQ. Title
+  `German Connectors List A1–B1: Word Order + Examples | TELC Words`. telc B1 practice-test facts (writing = email reply,
+  30 min, 3 criteria; speaking parts) from telc's own Übungstest 1 PDF.
+- Same commit: B1 topic page gets print/PDF (topic chooser + per-topic 🖨 button, test sheet, GA4 `print_list` level `b1-topics`)
+  + FAQ; no title/description/H1 change; word rows unchanged.
+- Links: start, A2, B1, tips, topic page + footers of all 12 landing pages. index.html untouched. Sitemap 14 URLs, lastmod 12-11.
+  deploy-check.txt = 2026-12-11T10:30:13Z.
+- NOT verified live: web fetch PROVENANCE_REQUIRED again; push confirmed on origin/main.
