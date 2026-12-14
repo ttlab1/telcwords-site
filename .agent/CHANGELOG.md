@@ -263,3 +263,12 @@ commits. Record every title/description change with old and new text.
 - Links: start, A2, B1, tips, topic page + footers of all 12 landing pages. index.html untouched. Sitemap 14 URLs, lastmod 12-11.
   deploy-check.txt = 2026-12-11T10:30:13Z.
 - NOT verified live: web fetch PROVENANCE_REQUIRED again; push confirmed on origin/main.
+
+## 2026-12-14 · technical-seo
+- Audit of all 14 pages + config: no §4 failures; sitemap/robots consistent; no overflow, JS errors or layout shift locally.
+- `9260f90`: index.html home link list + "German connectors list" (the only page without a home link). Game section byte-identical.
+- `7ebd3c8`: contrast to WCAG AA: article badges on 13 landing pages (der #1d4ed8, die #be185d, das #15803d; white text),
+  A1/A2 level badges (#15803d, #0f766e), home info text #9a9ac4. No text/title/description/H1 changes.
+  Sitemap lastmod 2026-12-14 (all 14). deploy-check.txt = 2026-12-14T09:48:47Z.
+- NOT verified live: direct fetches PROVENANCE_REQUIRED; home page via WebSearch link still showed the 12-10 state
+  19 min after the push (probably a stored copy). Report `.agent/reports/2026-12-14-technical-seo.md`.

@@ -19,6 +19,7 @@ findings at the right place, and keep this file short and current.
       2026-12-10 analytics run: direct fetches blocked again, BUT fetching a URL returned by WebSearch
       (allowed_domains telcwords.com) worked for https://telcwords.com/ (live content). Other pages came back as
       stale stored copies or blocked. Use this route for at least the home page in unattended runs.
+      2026-12-11 content and 2026-12-14 technical-seo runs: direct fetches blocked again.
       2026-12-01 content run: blocked again (PROVENANCE_REQUIRED) → approval does NOT persist into
       scheduled runs; the owner needs a permanent allow rule for telcwords.com fetches.
       2026-11-26: a first fetch can return a stale copy (even pre-11-15 files); always use a
@@ -26,8 +27,11 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-07 (`a8f115a`): index.html head tags, WebSite JSON-LD, links to start.html + two verb pages.
 - [x] 2026-11-30 (`9f57df4`): 320 px overflow fixed (big CTA wraps ≤360 px; topic-table cells wrap).
 - [x] 2026-12-07 (`13e5768`): violet link contrast raised to ≥4.5:1 on 7 landing pages.
-- [ ] Proposal: contrast of white text on article badges (das 2.28, die 3.53, der 3.68), A1/A2 level badges
-      (3.30/3.74) and muted home-page text (3.35–3.71).
+- [x] 2026-12-14 (`7ebd3c8`): article badges, A1/A2 level badges and home info text now ≥4.5:1. Left: game UI "XP" text
+      (3.35, game code).
+- [x] 2026-12-14 (`9260f90`): home links to german-connectors-list.html.
+- [ ] 2026-12-14: push NOT seen live; home via WebSearch link still showed the 12-10 state 19 min after the push. Next run:
+      confirm deploy-check.txt reads 2026-12-14T09:48:47Z (or later) and home lists "German connectors list".
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
       301 from the server (so far only seen through a browser that may upgrade to
