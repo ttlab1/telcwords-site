@@ -272,3 +272,14 @@ commits. Record every title/description change with old and new text.
   Sitemap lastmod 2026-12-14 (all 14). deploy-check.txt = 2026-12-14T09:48:47Z.
 - NOT verified live: direct fetches PROVENANCE_REQUIRED; home page via WebSearch link still showed the 12-10 state
   19 min after the push (probably a stored copy). Report `.agent/reports/2026-12-14-technical-seo.md`.
+
+## 2026-12-15 · content
+- `3bef2a8`: NEW https://telcwords.com/telc-b1-exam-format.html — telc Deutsch B1 (Zertifikat Deutsch) format table, points
+  weighting, pass mark (60 % in written 135/225 and oral 45/75), grade bands, worked examples, one section per part with 82 words
+  from `WORDS` (meanings verbatim), 8-week plan, FAQ. Title `telc Deutsch B1 Exam Format: Parts, Points, Pass Mark | TELC Words`.
+  Facts from telc's own Übungstest 1 (revised ed.) + telc.net exam page; says telc Deutsch A2·B1 is a different exam.
+- Links: start, B1 list, B1 topic page, tips, connectors + footers of all 13 landing pages. index.html untouched. Sitemap 15 URLs,
+  lastmod 12-15. deploy-check.txt = 2026-12-15T10:28:02Z.
+- Windsor.ai reads paused (free plan now allows 1 account, 2 connected) → no Search Console data this run.
+- Live: 12-14 push confirmed (home shows connectors link via WebSearch route); new page NOT verified (PROVENANCE_REQUIRED).
+

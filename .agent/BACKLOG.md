@@ -30,8 +30,10 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-14 (`7ebd3c8`): article badges, A1/A2 level badges and home info text now ≥4.5:1. Left: game UI "XP" text
       (3.35, game code).
 - [x] 2026-12-14 (`9260f90`): home links to german-connectors-list.html.
-- [ ] 2026-12-14: push NOT seen live; home via WebSearch link still showed the 12-10 state 19 min after the push. Next run:
-      confirm deploy-check.txt reads 2026-12-14T09:48:47Z (or later) and home lists "German connectors list".
+- [x] 2026-12-14 push confirmed live on 2026-12-15 (home lists "German connectors list", via WebSearch-link route).
+- [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
+      Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
+- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens.
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
       301 from the server (so far only seen through a browser that may upgrade to
@@ -75,7 +77,10 @@ findings at the right place, and keep this file short and current.
       "to work something out figure out" lacks a slash; A2 `schlafengehen`
       stored as one word (standard: schlafen gehen).
       C1 "den Run laut werden lassen nach (+ Dat.)" → should be "den Ruf …" (found 2026-12-01).
-- [ ] Exam explainer pages (format of each TELC level), facts verified on telc.net.
+- [x] 2026-12-15 (`3bef2a8`): NEW `telc-b1-exam-format.html` (Zertifikat Deutsch / telc Deutsch B1). Watch impressions from
+      ~2026-12-29. If telc changes the format, update it. Note: telc Deutsch A2·B1 (2023, 240 points) is a DIFFERENT exam;
+      a 2023 shop PDF titled like a B1 test belongs to it — do not mix the numbers.
+- [ ] Exam explainer pages for other levels (A2 Start Deutsch 2, B2), only from telc's own practice tests; after B1 shows impressions.
       2026-12-11: telc's own practice-test PDFs on shop.telc.net are fetchable (as stored copies) and give part names, times
       and scoring for telc Deutsch B1 → good base for a "telc Deutsch B1 exam format" page.
 
