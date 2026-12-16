@@ -49,6 +49,9 @@ findings at the right place, and keep this file short and current.
       already sends about half as many organic visits as Google).
 
 ## Content
+- [ ] 2026-12-16 (distribution): FIX `telc-b1-exam-format.html` line ~147 "One extra correct answer in reading or listening is
+      worth 5 points": true for Reading 1–2 and Listening 1, 3; Reading 3 and Listening 2 are 2.5 per item (25 points / 10 items).
+      Also add a home-page (index.html link list) link to this page (none yet, checked live 12-16).
 - [x] 2026-11-27 (`e87ad9c`): expanded `telc-exam-vocabulary-tips.html` (~305 → ~1,790 words;
       title/description/H1 changed, see changelog; judge from 2026-12-18).
 - [x] 2026-11-27 (`e87ad9c`): NEW `german-separable-verbs-list.html` (138 verbs A1–B1 by prefix).
@@ -150,3 +153,9 @@ findings at the right place, and keep this file short and current.
       in cloud runs. Needs the owner to turn on "Require this computer" for the distribution task (desktop app).
 - [x] 2026-12-09: hiteshsahu.com page not found again → dropped. Avoid "pad"/hedgedoc spam pages (link schemes).
 - [ ] ChatGPT referrals (5 in 28 days, 4 to start.html, all engaged): watch; keep start.html the clear list hub.
+- [x] 2026-12-16: drafts r/germanlearning (connectors; replaces 12-02 draft) and Lemmy !german@lemmy.world (telc B1 points
+      per part; post only after the 2.5-point fix). Measure reddit/lemmy referrals to `/german-connectors-list.html` and
+      `/telc-b1-exam-format.html`. Nothing posted: this run's prompt forbids posting/sending, unlike PLAYBOOK 2.5 → owner to align.
+- [x] 2026-12-16: 4 backlink targets (AA Reutlingen link PDF, IBIS e.V. Oldenburg, Stadt Offenbach "Deutsch üben" form,
+      WhatsUp Germany). Not sent. Do not repeat before 2027-03 unless a reply comes. 12-10 emails: no reply as of 12-16.
+

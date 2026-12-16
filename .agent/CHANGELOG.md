@@ -283,3 +283,9 @@ commits. Record every title/description change with old and new text.
 - Windsor.ai reads paused (free plan now allows 1 account, 2 connected) → no Search Console data this run.
 - Live: 12-14 push confirmed (home shows connectors link via WebSearch route); new page NOT verified (PROVENANCE_REQUIRED).
 
+## 2026-12-16 · distribution
+- No site changes. Report `.agent/reports/2026-12-16-distribution.md`. Nothing posted or sent (run prompt forbids it; playbook 2.5 allows it → owner to align).
+- Windsor.ai reads still paused → no referral data. No replies yet to the three 12-10 emails.
+- Drafts: r/germanlearning (connectors by word order; replaces the unposted 12-02 draft), Lemmy !german (telc B1 points per part).
+- Backlink targets: Agentur für Arbeit Reutlingen link PDF, IBIS e.V. Oldenburg, Stadt Offenbach "Deutsch üben", WhatsUp Germany.
+- Found: `telc-b1-exam-format.html` says every reading/listening item is worth 5 points; Reading 3 and Listening 2 are 2.5 (backlog).
