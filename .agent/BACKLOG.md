@@ -33,7 +33,9 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-14 push confirmed live on 2026-12-15 (home lists "German connectors list", via WebSearch-link route).
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
-- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens.
+      2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push. Postponed verdicts:
+      A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
+- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens. 12-17: still not verified (not in search index; home link to it IS live).
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
       301 from the server (so far only seen through a browser that may upgrade to
@@ -49,9 +51,9 @@ findings at the right place, and keep this file short and current.
       already sends about half as many organic visits as Google).
 
 ## Content
-- [ ] 2026-12-16 (distribution): FIX `telc-b1-exam-format.html` line ~147 "One extra correct answer in reading or listening is
+- [x] 2026-12-17 (`f8bd6db`, analytics): points-per-item sentence fixed + home link added. (Was: 2026-12-16 (distribution): FIX `telc-b1-exam-format.html` line ~147 "One extra correct answer in reading or listening is
       worth 5 points": true for Reading 1–2 and Listening 1, 3; Reading 3 and Listening 2 are 2.5 per item (25 points / 10 items).
-      Also add a home-page (index.html link list) link to this page (none yet, checked live 12-16).
+      Also add a home-page (index.html link list) link to this page (none yet, checked live 12-16).) Lemmy draft of 12-16 is now unblocked.
 - [x] 2026-11-27 (`e87ad9c`): expanded `telc-exam-vocabulary-tips.html` (~305 → ~1,790 words;
       title/description/H1 changed, see changelog; judge from 2026-12-18).
 - [x] 2026-11-27 (`e87ad9c`): NEW `german-separable-verbs-list.html` (138 verbs A1–B1 by prefix).

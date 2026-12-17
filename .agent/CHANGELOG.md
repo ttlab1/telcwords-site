@@ -289,3 +289,14 @@ commits. Record every title/description change with old and new text.
 - Drafts: r/germanlearning (connectors by word order; replaces the unposted 12-02 draft), Lemmy !german (telc B1 points per part).
 - Backlink targets: Agentur für Arbeit Reutlingen link PDF, IBIS e.V. Oldenburg, Stadt Offenbach "Deutsch üben", WhatsUp Germany.
 - Found: `telc-b1-exam-format.html` says every reading/listening item is worth 5 points; Reading 3 and Listening 2 are 2.5 (backlog).
+
+## 2026-12-17 · analytics
+- Windsor.ai reads still paused (free plan 1 account, 2 connected): no GSC/GA4 data; nothing analysed or judged; no numbers.
+  Report `.agent/reports/2026-12-17-analytics.md`. Owner notified.
+- `f8bd6db`: `telc-b1-exam-format.html` sentence fixed (backlog item from 12-16).
+  Old: `One extra correct answer in reading or listening is worth 5 points, while one gap in the Sprachbausteine is worth 1.5 points.`
+  New: `One extra correct answer is worth 5 points in Reading 1 and 2 and in Listening 1 and 3, and 2.5 points in Reading 3 and Listening 2, while one gap in the Sprachbausteine is worth 1.5 points.`
+  dateModified 2026-12-17; no title/description/H1 change.
+- Same commit: index.html home link "telc B1 exam format"; head and game section byte-identical. Sitemap lastmod 12-17 (`/`, exam page).
+  deploy-check.txt = 2026-12-17T12:50:21Z.
+- Live: home page shows the new link (WebSearch-link route) → deployed. Exam page not verified (direct fetch PROVENANCE_REQUIRED, not in search index).
