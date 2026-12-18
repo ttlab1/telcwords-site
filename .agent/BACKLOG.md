@@ -33,8 +33,10 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-14 push confirmed live on 2026-12-15 (home lists "German connectors list", via WebSearch-link route).
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
-      2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push. Postponed verdicts:
+      2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
+      2026-12-18 content: still paused (4th run). Postponed verdicts:
       A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
+- [ ] 2026-12-18: `82070ea` (how-many-german-words-per-level.html) not verified live; owner/next run confirm.
 - [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens. 12-17: still not verified (not in search index; home link to it IS live).
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
@@ -68,7 +70,8 @@ findings at the right place, and keep this file short and current.
       ~2026-12-22. Its table and counts must stay in sync with `WORDS`/`PLURALS`.
 - [x] 2026-12-10 (`9e5be3d`): home page link to `german-noun-plurals.html` (verified live).
 - [ ] A2 topic page with the same approach (after the B1 page shows impressions).
-- [ ] "How many words do you need for TELC A1/A2/B1/B2/C1" explainer.
+- [x] 2026-12-18 (`82070ea`): NEW `how-many-german-words-per-level.html` (official list sizes + our counts + self-test). Watch
+      impressions and GA4 `size_test` from ~2027-01-01. Counts table and embedded test sample must be regenerated if `WORDS` changes.
 - [x] 2026-12-04 (`73e7f00`): printable / save-as-PDF lists on the five level pages (print stylesheet,
       test-sheet mode, PDF section + FAQ). Demand was 3 "pdf" queries (B1 pos 32, A2 pos 34, C1 pos 9).
       Judge from ~2026-12-18: those queries' positions + GA4 event `print_list`.

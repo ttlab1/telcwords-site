@@ -300,3 +300,13 @@ commits. Record every title/description change with old and new text.
 - Same commit: index.html home link "telc B1 exam format"; head and game section byte-identical. Sitemap lastmod 12-17 (`/`, exam page).
   deploy-check.txt = 2026-12-17T12:50:21Z.
 - Live: home page shows the new link (WebSearch-link route) → deployed. Exam page not verified (direct fetch PROVENANCE_REQUIRED, not in search index).
+
+## 2026-12-18 · content
+- `82070ea`: NEW https://telcwords.com/how-many-german-words-per-level.html — official list sizes (A1 ~650, A1+A2 ~1,250, Goethe B1
+  ~2,400; none found for B2/C1), our counts from `WORDS` (new per level, cumulative 5,078 different entries), word types per level,
+  receptive vs active, time arithmetic, 50-word vocabulary self-test (GA4 event `size_test`), FAQ, sources.
+  Title `How Many German Words for A1, A2, B1, B2, C1? | TELC Words`.
+- Links: home link list (head + game section byte-identical), start, A1 FAQ, B1 list, tips guide + footers of all 15 landing pages.
+  Sitemap 16 URLs, lastmod 12-18. deploy-check.txt = 2026-12-18T10:29:24Z.
+- Windsor.ai reads still paused → no Search Console data. NOT verified live (PROVENANCE_REQUIRED; search route gave a 12-17 stored copy).
+
