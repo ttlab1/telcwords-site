@@ -310,3 +310,11 @@ commits. Record every title/description change with old and new text.
   Sitemap 16 URLs, lastmod 12-18. deploy-check.txt = 2026-12-18T10:29:24Z.
 - Windsor.ai reads still paused → no Search Console data. NOT verified live (PROVENANCE_REQUIRED; search route gave a 12-17 stored copy).
 
+
+## 2026-12-21 · technical-seo
+- Audit of all 16 pages + config: no §4 failures; sitemap/robots consistent; no orphans, overflow, JS errors or layout shift locally.
+- `42b41f1`: footer and breadcrumb links on 15 landing pages get 4px vertical padding (tap targets ≥24 px); "Start the test" button on
+  how-many-german-words-per-level.html #8b5cf6 → #7c3aed (contrast ≥4.5:1). No text/title/description/H1 changes. index.html untouched.
+  Sitemap lastmod 2026-12-21 (15 pages). deploy-check.txt = 2026-12-21T09:49:29Z.
+- Live: 12-17 and 12-18 pushes confirmed (home link list + B2 footer, WebSearch-link route). This push NOT proven live (direct fetch
+  PROVENANCE_REQUIRED; fetch tool strips CSS). Report `.agent/reports/2026-12-21-technical-seo.md`.

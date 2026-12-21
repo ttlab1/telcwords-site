@@ -36,8 +36,11 @@ findings at the right place, and keep this file short and current.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
       2026-12-18 content: still paused (4th run). Postponed verdicts:
       A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
-- [ ] 2026-12-18: `82070ea` (how-many-german-words-per-level.html) not verified live; owner/next run confirm.
-- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens. 12-17: still not verified (not in search index; home link to it IS live).
+- [x] 2026-12-21: `82070ea` deployed (home link + B2 footer link to the new page seen live). Page itself not fetched yet.
+- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens. 12-17: still not verified (not in search index; home link to it IS live). 12-21: same.
+- [x] 2026-12-21 (`42b41f1`): footer/breadcrumb tap targets ≥24 px (15 pages); words-per-level test button contrast. Not proven live (CSS not visible via fetch).
+- [ ] Proposal only: game-screen text colours in index.html below 4.5:1 (tagline 3.71, level descriptions/XP 3.35, B1 badge 4.07). Game code → owner decision.
+- [ ] Note: Article JSON-LD on articles guide + tips guide lacks datePublished; real date (pre-2026-11-16) unknown → leave unless the owner knows it.
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
 - [ ] Confirm from outside the browser that `http://telcwords.com/` answers with a
       301 from the server (so far only seen through a browser that may upgrade to
