@@ -318,3 +318,13 @@ commits. Record every title/description change with old and new text.
   Sitemap lastmod 2026-12-21 (15 pages). deploy-check.txt = 2026-12-21T09:49:29Z.
 - Live: 12-17 and 12-18 pushes confirmed (home link list + B2 footer, WebSearch-link route). This push NOT proven live (direct fetch
   PROVENANCE_REQUIRED; fetch tool strips CSS). Report `.agent/reports/2026-12-21-technical-seo.md`.
+
+## 2026-12-22 · content
+- `0111bb3`: NEW https://telcwords.com/german-reflexive-verbs-list.html — 162 reflexive verbs: 37 A1–B1 verbs stored without sich (with
+  reflexive use noted) + all 125 sich entries of B1/B2/C1 verbatim; Akk/Dat label per verb (13 dative), "3rd"/"fixed"/"always sich"
+  marks, pronoun table, dative rule, word order, Perfekt with haben, mistakes, 12-question test (GA4 event `reflexive_quiz`), FAQ.
+  Title `German Reflexive Verbs List A1–C1: sich, mich or mir? | TELC Words`.
+- Links: home link list (head + game section byte-identical), start, B1/C1 lists, tips, separable, prepositions, connectors + footers of
+  all 15 other landing pages. Sitemap 17 URLs, lastmod 12-22. deploy-check.txt = 2026-12-22T10:38:15Z.
+- Windsor.ai reads still paused → no Search Console data. Live: new page, home link and footers verified by WebFetch; also confirmed
+  telc-b1-exam-format.html and how-many-german-words-per-level.html live.

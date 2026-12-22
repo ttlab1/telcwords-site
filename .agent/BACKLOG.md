@@ -34,10 +34,11 @@ findings at the right place, and keep this file short and current.
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
-      2026-12-18 content: still paused (4th run). Postponed verdicts:
+      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). Postponed verdicts:
       A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
 - [x] 2026-12-21: `82070ea` deployed (home link + B2 footer link to the new page seen live). Page itself not fetched yet.
-- [ ] 2026-12-15: `3bef2a8` (telc-b1-exam-format.html) not verified live; next run confirm the page opens. 12-17: still not verified (not in search index; home link to it IS live). 12-21: same.
+- [x] 2026-12-22: `3bef2a8` telc-b1-exam-format.html verified live (with the 12-17 points fix); how-many-german-words-per-level.html live too.
+- Note 2026-12-22: plain-URL WebFetch worked for pages linked from a fetched page (home → new page); deploy-check.txt still refused.
 - [x] 2026-12-21 (`42b41f1`): footer/breadcrumb tap targets ≥24 px (15 pages); words-per-level test button contrast. Not proven live (CSS not visible via fetch).
 - [ ] Proposal only: game-screen text colours in index.html below 4.5:1 (tagline 3.71, level descriptions/XP 3.35, B1 badge 4.07). Game code → owner decision.
 - [ ] Note: Article JSON-LD on articles guide + tips guide lacks datePublished; real date (pre-2026-11-16) unknown → leave unless the owner knows it.
@@ -82,8 +83,10 @@ findings at the right place, and keep this file short and current.
       GA4 `print_list` level `b1-topics`). Judge use from ~2026-12-25.
 - [x] 2026-12-11 (`520a647`): NEW `german-connectors-list.html` (43 A1–B1 connectors by word order, opinion phrases, self-test).
       Watch impressions from ~2026-12-25. Tables copy `WORDS` meanings verbatim: regenerate if connector entries change.
+- [x] 2026-12-22 (`0111bb3`): NEW `german-reflexive-verbs-list.html` (162 verbs: 37 A1–B1 without sich + all 125 B1/B2/C1 sich entries,
+      Akk/Dat per verb, test with GA4 `reflexive_quiz`). Watch impressions from ~2027-01-05. Tables must equal all sich entries in `WORDS`.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
-- [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01.
+- [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01; reflexive verbs 2026-12-22.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
       "to work something out figure out" lacks a slash; A2 `schlafengehen`
       stored as one word (standard: schlafen gehen).
