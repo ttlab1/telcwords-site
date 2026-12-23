@@ -328,3 +328,10 @@ commits. Record every title/description change with old and new text.
   all 15 other landing pages. Sitemap 17 URLs, lastmod 12-22. deploy-check.txt = 2026-12-22T10:38:15Z.
 - Windsor.ai reads still paused → no Search Console data. Live: new page, home link and footers verified by WebFetch; also confirmed
   telc-b1-exam-format.html and how-many-german-words-per-level.html live.
+
+## 2026-12-23 · distribution
+- No site changes. Report `.agent/reports/2026-12-23-distribution.md`. Nothing posted or sent (run prompt is draft-only; playbook 2.5 still differs).
+- Windsor.ai reads still paused → no referral data.
+- Drafts: r/German (reflexive verbs: mich or mir?, link to the 12-22 page; replaces the unposted 12-09 plural draft this week),
+  r/lernen_german (how many words for B1, link to the 12-18 page). Goethe B1 ~2,400 lexical units re-checked in the Goethe PDF.
+- Backlink targets: Hochschule Heilbronn DaF link list, awesome-german/vocabulary (GitHub), marcogrimaldi29.com German resources, WUSTL Germanic LibGuide.

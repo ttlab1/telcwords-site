@@ -34,7 +34,7 @@ findings at the right place, and keep this file short and current.
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
-      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). Postponed verdicts:
+      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-23 distribution: still paused (6th). Postponed verdicts:
       A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
 - [x] 2026-12-21: `82070ea` deployed (home link + B2 footer link to the new page seen live). Page itself not fetched yet.
 - [x] 2026-12-22: `3bef2a8` telc-b1-exam-format.html verified live (with the 12-17 points fix); how-many-german-words-per-level.html live too.
@@ -169,4 +169,8 @@ findings at the right place, and keep this file short and current.
       `/telc-b1-exam-format.html`. Nothing posted: this run's prompt forbids posting/sending, unlike PLAYBOOK 2.5 → owner to align.
 - [x] 2026-12-16: 4 backlink targets (AA Reutlingen link PDF, IBIS e.V. Oldenburg, Stadt Offenbach "Deutsch üben" form,
       WhatsUp Germany). Not sent. Do not repeat before 2027-03 unless a reply comes. 12-10 emails: no reply as of 12-16.
-
+- [x] 2026-12-23: drafts r/German (reflexive verbs mich/mir → `/german-reflexive-verbs-list.html`) and r/lernen_german (words per level
+      → `/how-many-german-words-per-level.html`). Not posted (draft-only prompt). Next r/German not before 2026-12-30. Still pending from
+      12-16: Lemmy !german (B1 points, now correct) and r/germanlearning (connectors).
+- [x] 2026-12-23: 4 backlink targets (HS Heilbronn DaF links, awesome-german/vocabulary, marcogrimaldi29.com, WUSTL LibGuide). Not sent.
+      Do not repeat before 2027-03 unless a reply comes. Replies to the 12-10 emails not checked this run.
