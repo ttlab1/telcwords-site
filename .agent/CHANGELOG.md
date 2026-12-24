@@ -340,4 +340,4 @@ commits. Record every title/description change with old and new text.
 - Windsor.ai reads still paused (free plan 1 account, 2 connected): no GSC/GA4 data, 7th run in a row; nothing analysed or judged,
   no numbers. start.html verdict (due today) postponed with the other overdue verdicts. Owner notified by push.
 - Data-free self-checks on all 17 pages + sitemap passed; no page changes. deploy-check.txt = 2026-12-24T12:55:40Z.
-- Live: home page (WebSearch-link route, stored copy) shows the 12-22 state. Report `.agent/reports/2026-12-24-analytics.md`.
+- Live: home page (WebSearch-link route, stored copy) shows the 12-22 state; deploy-check probe not verifiable (PROVENANCE_REQUIRED). Report `.agent/reports/2026-12-24-analytics.md`.

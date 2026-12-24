@@ -31,7 +31,7 @@
 - Direct WebFetch of https://telcwords.com/ and /sitemap.xml: refused (PROVENANCE_REQUIRED), as in earlier unattended runs.
 - WebSearch-link route: home page fetched (stored copy, retrieved 11:03 UTC): renders, link list shows "Reflexive verbs list",
   "telc B1 exam format", "How many words per level" → the 12-22 state is live.
-- deploy-check.txt probe after the push: see changelog entry.
+- deploy-check.txt probe after the push (`606b179`): direct fetch refused (PROVENANCE_REQUIRED) → probe NOT verified live; push confirmed on origin/main. No page changed, so nothing on the live site depends on it.
 
 ## Next steps
 - Owner: restore Windsor reads (disconnect one of the two accounts, or upgrade). If only one stays, keep Search Console
