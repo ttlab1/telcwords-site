@@ -335,3 +335,9 @@ commits. Record every title/description change with old and new text.
 - Drafts: r/German (reflexive verbs: mich or mir?, link to the 12-22 page; replaces the unposted 12-09 plural draft this week),
   r/lernen_german (how many words for B1, link to the 12-18 page). Goethe B1 ~2,400 lexical units re-checked in the Goethe PDF.
 - Backlink targets: Hochschule Heilbronn DaF link list, awesome-german/vocabulary (GitHub), marcogrimaldi29.com German resources, WUSTL Germanic LibGuide.
+
+## 2026-12-24 · analytics
+- Windsor.ai reads still paused (free plan 1 account, 2 connected): no GSC/GA4 data, 7th run in a row; nothing analysed or judged,
+  no numbers. start.html verdict (due today) postponed with the other overdue verdicts. Owner notified by push.
+- Data-free self-checks on all 17 pages + sitemap passed; no page changes. deploy-check.txt = 2026-12-24T12:55:40Z.
+- Live: home page (WebSearch-link route, stored copy) shows the 12-22 state. Report `.agent/reports/2026-12-24-analytics.md`.

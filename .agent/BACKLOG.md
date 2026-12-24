@@ -34,8 +34,9 @@ findings at the right place, and keep this file short and current.
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
-      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-23 distribution: still paused (6th). Postponed verdicts:
-      A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24), articles guide (12-31).
+      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-23 distribution: still paused (6th). 2026-12-24 analytics: still paused (7th run); owner notified by push. Postponed verdicts:
+      A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24, now overdue), articles guide (12-31).
+      Free plan keeps ~30 days only: the longer the pause, the less of the 12-03/12-10 change windows can still be judged.
 - [x] 2026-12-21: `82070ea` deployed (home link + B2 footer link to the new page seen live). Page itself not fetched yet.
 - [x] 2026-12-22: `3bef2a8` telc-b1-exam-format.html verified live (with the 12-17 points fix); how-many-german-words-per-level.html live too.
 - Note 2026-12-22: plain-URL WebFetch worked for pages linked from a fetched page (home → new page); deploy-check.txt still refused.
