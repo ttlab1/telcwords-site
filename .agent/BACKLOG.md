@@ -34,7 +34,7 @@ findings at the right place, and keep this file short and current.
 - [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
-      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-23 distribution: still paused (6th). 2026-12-24 analytics: still paused (7th run); owner notified by push. Postponed verdicts:
+      2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-25 content: still paused (8th run). 2026-12-23 distribution: still paused (6th). 2026-12-24 analytics: still paused (7th run); owner notified by push. Postponed verdicts:
       A1/B1 title test (12-17), tips + printable lists (12-18), start.html (12-24, now overdue), articles guide (12-31).
       Free plan keeps ~30 days only: the longer the pause, the less of the 12-03/12-10 change windows can still be judged.
 - [x] 2026-12-21: `82070ea` deployed (home link + B2 footer link to the new page seen live). Page itself not fetched yet.
@@ -86,12 +86,17 @@ findings at the right place, and keep this file short and current.
       Watch impressions from ~2026-12-25. Tables copy `WORDS` meanings verbatim: regenerate if connector entries change.
 - [x] 2026-12-22 (`0111bb3`): NEW `german-reflexive-verbs-list.html` (162 verbs: 37 A1–B1 without sich + all 125 B1/B2/C1 sich entries,
       Akk/Dat per verb, test with GA4 `reflexive_quiz`). Watch impressions from ~2027-01-05. Tables must equal all sich entries in `WORDS`.
+- [x] 2026-12-25 (`8527a1c`): NEW `german-nomen-verb-verbindungen.html` (78 B2/C1 noun-verb phrases by verb, test with GA4 `nvv_quiz`). Watch
+      impressions from ~2027-01-08. NOT yet verified live (fetch refused) → next run: confirm. Rows asserted against `WORDS`; regenerate if they change.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
-- [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01; reflexive verbs 2026-12-22.
+- [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01; reflexive verbs 2026-12-22; Nomen-Verb-Verbindungen 2026-12-25.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
       "to work something out figure out" lacks a slash; A2 `schlafengehen`
       stored as one word (standard: schlafen gehen).
       C1 "den Run laut werden lassen nach (+ Dat.)" → should be "den Ruf …" (found 2026-12-01).
+      Found 2026-12-25: C1 "Pltz finden" (Platz), "etw. infrage Frage stellen" (infrage stellen), "Zwischentone setzen" (Zwischentöne),
+      "Anspruch nehmen" (incomplete duplicate of "etw. in Anspruch nehmen"); B1 English "to is out" (aus sein), "to is born" (geboren werden),
+      B1 Überstunde "over time" (overtime).
 - [x] 2026-12-15 (`3bef2a8`): NEW `telc-b1-exam-format.html` (Zertifikat Deutsch / telc Deutsch B1). Watch impressions from
       ~2026-12-29. If telc changes the format, update it. Note: telc Deutsch A2·B1 (2023, 240 points) is a DIFFERENT exam;
       a 2023 shop PDF titled like a B1 test belongs to it — do not mix the numbers.

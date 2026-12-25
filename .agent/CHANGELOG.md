@@ -341,3 +341,16 @@ commits. Record every title/description change with old and new text.
   no numbers. start.html verdict (due today) postponed with the other overdue verdicts. Owner notified by push.
 - Data-free self-checks on all 17 pages + sitemap passed; no page changes. deploy-check.txt = 2026-12-24T12:55:40Z.
 - Live: home page (WebSearch-link route, stored copy) shows the 12-22 state; deploy-check probe not verifiable (PROVENANCE_REQUIRED). Report `.agent/reports/2026-12-24-analytics.md`.
+
+## 2026-12-25 · content
+- `8527a1c`: NEW https://telcwords.com/german-nomen-verb-verbindungen.html — 78 Nomen-Verb-Verbindungen from `WORDS` (B2 20, C1 58) in 11 verb
+  groups, stored German/English verbatim, own simpler verb + example per phrase; "you know the noun" table (15 nouns, 3 meaning shifts);
+  sentence position, passive meaning, nicht/kein, stellen/stehen, six mistakes, 12-question test (GA4 event `nvv_quiz`), FAQ.
+  Title `Nomen-Verb-Verbindungen List B2–C1: 78 German Noun-Verb Phrases | TELC Words`. One telc fact (B2 Sprachbausteine: grammar + vocabulary
+  part) checked in telc's B2 Lernzielbeschreibung on telc.net.
+- Links: home link list (head + everything from `</nav>` byte-identical), start, B2/C1 list tips, verbs with prepositions + footers of all 16
+  other landing pages; report commit adds a link on the B2 list's word "Funktionsverbgefüge". Sitemap 18 URLs, lastmod 12-25.
+  deploy-check.txt = 2026-12-25T10:32:29Z.
+- Windsor.ai reads still paused → no Search Console data (8th run). NOT verified live (PROVENANCE_REQUIRED; search route gave 12-24 stored copies).
+  Report `.agent/reports/2026-12-25-content.md`.
+
