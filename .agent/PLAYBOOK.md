@@ -147,12 +147,6 @@ terms "Wortliste / Wortschatzliste" (done in that run; no German pages, rule 2.4
 (b) no paid Windsor.ai plan: the connector returns only the last 30 days, so "previous 28 days"
 cannot be pulled. Compare the two 14-day halves of the last 28 days, the previous reports'
 numbers and the baseline instead, and say so in the report.
-2026-12-25 owner decision: Windsor stays on the free plan, which includes only ONE connected account.
-The owner disconnects one of the two (Search Console recommended to keep). From then on only one of
-`searchconsole` / `googleanalytics4` answers. Use the one that works; the missing one is a known,
-accepted gap, not an outage: do not report it as a failure or notify the owner about it. Skip the
-judgements that need the missing source (GA4: referrals, landing pages, events; Search Console: queries,
-positions, CTR) and say in the report which source was used. If BOTH fail, report that once.
 2026-12-25 owner decision: the Windsor free plan allows only 1 account, so the GA4 account (531222453) was
 deselected in Windsor at the owner's request; Search Console stays connected and reads work again. GA4 data
 (sessions, sources, events such as print_list, size_test, reflexive_quiz, nvv_quiz) is NOT available through
