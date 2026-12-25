@@ -31,7 +31,8 @@ findings at the right place, and keep this file short and current.
       (3.35, game code).
 - [x] 2026-12-14 (`9260f90`): home links to german-connectors-list.html.
 - [x] 2026-12-14 push confirmed live on 2026-12-15 (home lists "German connectors list", via WebSearch-link route).
-- [ ] 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
+- [x] 2026-12-25: RESOLVED on the owner's instruction: GA4 deselected in Windsor, Search Console reads work again (tested: last 28 d by page).
+      GA4 now unavailable (see PLAYBOOK §5). Was: 2026-12-15: OWNER — Windsor.ai reads paused: free plan now includes 1 account, 2 connected (GA4 + Search Console).
       Owner must disconnect one or upgrade. Until then no GSC/GA4 data in runs.
       2026-12-17 analytics: still paused (3rd run in a row without data); owner notified by push.
       2026-12-18 content: still paused (4th run). 2026-12-22 content: still paused (5th run). 2026-12-25 content: still paused (8th run). 2026-12-23 distribution: still paused (6th). 2026-12-24 analytics: still paused (7th run); owner notified by push. Postponed verdicts:

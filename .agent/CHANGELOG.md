@@ -353,4 +353,6 @@ commits. Record every title/description change with old and new text.
   deploy-check.txt = 2026-12-25T10:32:29Z.
 - Windsor.ai reads still paused → no Search Console data (8th run). NOT verified live (PROVENANCE_REQUIRED; search route gave 12-24 stored copies).
   Report `.agent/reports/2026-12-25-content.md`.
-
+- Later the same day (owner reply): GA4 account deselected in Windsor (free plan = 1 account); Search Console reads work again
+  (test pull, last 28 days by page: B2 list 28 clicks / 227 impr, home 25 / 215, B1 list 22 / 336, C1 14 / 148, articles guide 0 / 218 at pos 14.7).
+  GA4 data no longer available via Windsor; no free alternative connector found. PLAYBOOK §5 updated.
