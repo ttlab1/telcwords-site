@@ -356,3 +356,11 @@ commits. Record every title/description change with old and new text.
 - Later the same day (owner reply): GA4 account deselected in Windsor (free plan = 1 account); Search Console reads work again
   (test pull, last 28 days by page: B2 list 28 clicks / 227 impr, home 25 / 215, B1 list 22 / 336, C1 14 / 148, articles guide 0 / 218 at pos 14.7).
   GA4 data no longer available via Windsor; no free alternative connector found. PLAYBOOK §5 updated.
+
+## 2026-12-25 · analytics (owner reply in the 12-24 session)
+- Owner: stop using Windsor.ai, find a free alternative; then chose "Windsor until Porter is connected". Free alternative found:
+  Porter Metrics (free plan 3 accounts = GSC + GA4 fit, 30 days history, MCP reads free). PLAYBOOK §5 gets a transition note:
+  Search Console via Windsor until Porter's tools appear, then both sources via Porter and no more Windsor.
+  Direct Google API route checked: not possible (googleapis.com blocked by the workspace network allowlist).
+- Prompts of the analytics, content and distribution scheduled tasks now point at PLAYBOOK §5 instead of naming Windsor.
+- Backlog: owner action item for connecting Porter. No site changes.
