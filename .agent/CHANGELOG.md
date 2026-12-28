@@ -364,3 +364,12 @@ commits. Record every title/description change with old and new text.
   Direct Google API route checked: not possible (googleapis.com blocked by the workspace network allowlist).
 - Prompts of the analytics, content and distribution scheduled tasks now point at PLAYBOOK §5 instead of naming Windsor.
 - Backlog: owner action item for connecting Porter. No site changes.
+
+## 2026-12-28 · technical-seo
+- Audit of all 18 pages + config: no §4 failures; sitemap (18) / robots consistent; structured data valid, FAQ text visible; no orphans,
+  overflow, JS errors or layout shift locally.
+- `42a039b`: tap targets ≥24 px for the home page link list (index.html `<head>` CSS `.seo-info nav` only; game scripts byte-identical) and for the
+  table-of-contents links on how-many-german-words-per-level.html and telc-b1-exam-format.html. No text/title/description/H1 changes.
+  Sitemap lastmod 2026-12-28 (3 URLs). deploy-check.txt = 2026-12-28T09:50:58Z.
+- Live: 12-22 and 12-25 pushes confirmed (home link list, B2 links, Nomen-Verb-Verbindungen page fetched). This push: both changed guide pages serve,
+  CSS change not provable (fetch strips CSS; deploy-check.txt refused). Report `.agent/reports/2026-12-28-technical-seo.md`.

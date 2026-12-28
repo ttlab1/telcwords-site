@@ -45,6 +45,7 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-22: `3bef2a8` telc-b1-exam-format.html verified live (with the 12-17 points fix); how-many-german-words-per-level.html live too.
 - Note 2026-12-22: plain-URL WebFetch worked for pages linked from a fetched page (home → new page); deploy-check.txt still refused.
 - [x] 2026-12-21 (`42b41f1`): footer/breadcrumb tap targets ≥24 px (15 pages); words-per-level test button contrast. Not proven live (CSS not visible via fetch).
+- [x] 2026-12-28 (`42a039b`): home link list + TOC links on words-per-level and B1 exam format ≥24 px tall. Left: table-cell links (spacing exception).
 - [ ] Proposal only: game-screen text colours in index.html below 4.5:1 (tagline 3.71, level descriptions/XP 3.35, B1 badge 4.07). Game code → owner decision.
 - [ ] Note: Article JSON-LD on articles guide + tips guide lacks datePublished; real date (pre-2026-11-16) unknown → leave unless the owner knows it.
 - [x] 2026-11-27: manifest has 192/512 px icons (favicon work).
@@ -91,7 +92,7 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-22 (`0111bb3`): NEW `german-reflexive-verbs-list.html` (162 verbs: 37 A1–B1 without sich + all 125 B1/B2/C1 sich entries,
       Akk/Dat per verb, test with GA4 `reflexive_quiz`). Watch impressions from ~2027-01-05. Tables must equal all sich entries in `WORDS`.
 - [x] 2026-12-25 (`8527a1c`): NEW `german-nomen-verb-verbindungen.html` (78 B2/C1 noun-verb phrases by verb, test with GA4 `nvv_quiz`). Watch
-      impressions from ~2027-01-08. NOT yet verified live (fetch refused) → next run: confirm. Rows asserted against `WORDS`; regenerate if they change.
+      impressions from ~2027-01-08. Verified live 2026-12-28 (technical-seo). Rows asserted against `WORDS`; regenerate if they change.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
 - [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01; reflexive verbs 2026-12-22; Nomen-Verb-Verbindungen 2026-12-25.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
