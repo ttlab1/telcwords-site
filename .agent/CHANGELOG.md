@@ -373,3 +373,13 @@ commits. Record every title/description change with old and new text.
   Sitemap lastmod 2026-12-28 (3 URLs). deploy-check.txt = 2026-12-28T09:50:58Z.
 - Live: 12-22 and 12-25 pushes confirmed (home link list, B2 links, Nomen-Verb-Verbindungen page fetched). This push: both changed guide pages serve,
   CSS change not provable (fetch strips CSS; deploy-check.txt refused). Report `.agent/reports/2026-12-28-technical-seo.md`.
+
+## 2026-12-29 · content
+- `b9d4067`: NEW https://telcwords.com/telc-b2-exam-format.html — telc Deutsch B2 part by part (format table, points per answer, writing/oral scoring,
+  score calculator with GA4 event `b2_calc`, 60 % rule + grades + worked examples, B1 vs B2 table, reading/Sprachbausteine/listening/writing/speaking
+  with 75 words from `WORDS`, 6-week plan, 6 FAQ). Title `telc Deutsch B2 Exam Format: Parts, Points + Score Calculator | TELC Words`.
+  Facts from telc.net (B2 overview, B2 Handbuch) and telc's B2 Übungstest 1, checked this run.
+- Links: home link list (head + everything from `</nav>` byte-identical), start, B2 list, B1 exam format, footers of all 17 other pages. Sitemap 19 URLs,
+  lastmod 12-29. deploy-check.txt = 2026-12-29T10:31:12Z.
+- Search Console via Windsor (Porter not yet present): B2 list now top page (34 clicks / 261 impr, 28 d); the 8 pages published since 11-27 have 0 impressions.
+- Live: deployed (B2 list fetched with new link; new page fetched live). deploy-check.txt still refused. Report `.agent/reports/2026-12-29-content.md`.

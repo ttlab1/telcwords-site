@@ -105,7 +105,9 @@ findings at the right place, and keep this file short and current.
 - [x] 2026-12-15 (`3bef2a8`): NEW `telc-b1-exam-format.html` (Zertifikat Deutsch / telc Deutsch B1). Watch impressions from
       ~2026-12-29. If telc changes the format, update it. Note: telc Deutsch A2·B1 (2023, 240 points) is a DIFFERENT exam;
       a 2023 shop PDF titled like a B1 test belongs to it — do not mix the numbers.
-- [ ] Exam explainer pages for other levels (A2 Start Deutsch 2, B2), only from telc's own practice tests; after B1 shows impressions.
+- [x] 2026-12-29 (`b9d4067`): NEW `telc-b2-exam-format.html` (points per answer, score calculator GA4 `b2_calc`, B1 vs B2, 75 words from `WORDS`).
+      Watch impressions from ~2027-01-12. If telc changes the B2 format, update it. Word tables asserted against `WORDS`.
+- [ ] Exam explainer page for A2 (telc Deutsch A2 / Start Deutsch 2), only from telc's own practice test; after B1/B2 exam pages show impressions.
       2026-12-11: telc's own practice-test PDFs on shop.telc.net are fetchable (as stored copies) and give part names, times
       and scoring for telc Deutsch B1 → good base for a "telc Deutsch B1 exam format" page.
 
@@ -142,6 +144,8 @@ findings at the right place, and keep this file short and current.
 - [ ] GA4 engagement fell 54.6 % → 37.9 % from 11-23 (mostly direct/Germany and Google→`/` at 19 %).
       Ask owner whether these are his own test visits; suggest a GA4 internal-traffic filter (his action).
 - [ ] Guide/grammar pages: 0 clicks in 28 days (articles, tips, topic, separable verbs, prepositions).
+- [ ] 2026-12-29 (content): the 8 pages published since 2026-11-27 have 0 impressions in 28 days (GSC via Windsor). OWNER (optional): Search Console URL
+      inspection → request indexing for the newest pages; check Pages → "Discovered/Crawled – currently not indexed". Re-check in the next analytics run.
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
 
 - [ ] Content idea (analytics 12-10): "c1 german vocabulary list pdf" (C1 pos 9) and "telc b1 vocabulary list with
