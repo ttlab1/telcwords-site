@@ -144,8 +144,12 @@ findings at the right place, and keep this file short and current.
 - [ ] GA4 engagement fell 54.6 % → 37.9 % from 11-23 (mostly direct/Germany and Google→`/` at 19 %).
       Ask owner whether these are his own test visits; suggest a GA4 internal-traffic filter (his action).
 - [ ] Guide/grammar pages: 0 clicks in 28 days (articles, tips, topic, separable verbs, prepositions).
-- [ ] 2026-12-29 (content): the 8 pages published since 2026-11-27 have 0 impressions in 28 days (GSC via Windsor). OWNER (optional): Search Console URL
-      inspection → request indexing for the newest pages; check Pages → "Discovered/Crawled – currently not indexed". Re-check in the next analytics run.
+- [ ] 2026-12-30: INDEXING — none of the 9 pages published since 2026-11-27 is in Google's index (inspect_url via Windsor):
+      crawled, not indexed: verbs with prepositions (crawled 12-02), noun plurals (12-13), reflexive verbs (12-24);
+      discovered, never crawled: separable verbs, words per level, Nomen-Verb-Verbindungen; unknown to Google: connectors, B1 exam format, B2 exam format.
+      Older pages (B2 list, tips) indexed. Sitemap OK (0 errors, downloaded 2026-12-30). All 9 submitted to IndexNow (Bing) 2026-12-30.
+      OWNER: "Request indexing" in Search Console for these 9 (no API exists). Agents: re-inspect weekly (analytics run); until some get indexed,
+      prefer improving/expanding existing indexed pages over adding many new ones, and submit every new/changed URL to IndexNow.
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
 
 - [ ] Content idea (analytics 12-10): "c1 german vocabulary list pdf" (C1 pos 9) and "telc b1 vocabulary list with

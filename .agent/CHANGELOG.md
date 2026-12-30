@@ -390,3 +390,9 @@ commits. Record every title/description change with old and new text.
 - Drafts: r/German (telc B2 points per answer + Reading 3 ad words, link to the 12-29 B2 exam page), r/germanlearning (10 Nomen-Verb-Verbindungen
   self-test, link to the 12-25 page; replaces the unposted 12-16 connectors draft this week).
 - Backlink targets: Omniglot German links, TH Ingolstadt Sprachenzentrum self-study DaF page, unibz "Useful links – learning German" PDF, AlternativeTo "Learn German" tag (owner account needed).
+
+## 2026-12-30 · content (owner reply: "if something needs doing, do it")
+- Search Console inspect_url (Windsor, read-only) on all 9 pages published since 11-27: none indexed (3 crawled–not indexed, 3 discovered–not crawled,
+  3 unknown). B2 list and tips guide indexed. Sitemap: 0 errors, downloaded 2026-12-30. Request indexing has no API → owner action.
+- `70cbde5`: IndexNow key file `/95823853d230200aff1d50a03720b329.txt`; all 9 URLs submitted to api.indexnow.org (GET, empty responses; status not visible).
+- PLAYBOOK §5: note on inspect_url / list_sitemaps and IndexNow. Backlog: indexing item rewritten.
