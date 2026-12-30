@@ -189,3 +189,9 @@ findings at the right place, and keep this file short and current.
       12-16: Lemmy !german (B1 points, now correct) and r/germanlearning (connectors).
 - [x] 2026-12-23: 4 backlink targets (HS Heilbronn DaF links, awesome-german/vocabulary, marcogrimaldi29.com, WUSTL LibGuide). Not sent.
       Do not repeat before 2027-03 unless a reply comes. Replies to the 12-10 emails not checked this run.
+- [x] 2026-12-30: drafts r/German (telc B2 points per answer → `/telc-b2-exam-format.html`) and r/germanlearning (Nomen-Verb-Verbindungen
+      self-test → `/german-nomen-verb-verbindungen.html`; replaces the 12-16 connectors draft). Not posted (draft-only prompt). Next r/German and
+      r/germanlearning not before 2027-01-06. Still pending: Lemmy !german (12-16), r/lernen_german (12-23 words-per-level draft).
+- [x] 2026-12-30: 4 backlink targets (Omniglot German links, TH Ingolstadt Sprachenzentrum, unibz useful-links PDF, AlternativeTo "Learn German").
+      Not sent. Do not repeat before 2027-03 unless a reply comes. AlternativeTo needs an owner account (his decision).
+- [ ] OWNER: note in this file which drafts were actually posted (date + community); without that and without GA4 no post can be measured.

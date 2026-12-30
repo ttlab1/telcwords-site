@@ -383,3 +383,10 @@ commits. Record every title/description change with old and new text.
   lastmod 12-29. deploy-check.txt = 2026-12-29T10:31:12Z.
 - Search Console via Windsor (Porter not yet present): B2 list now top page (34 clicks / 261 impr, 28 d); the 8 pages published since 11-27 have 0 impressions.
 - Live: deployed (B2 list fetched with new link; new page fetched live). deploy-check.txt still refused. Report `.agent/reports/2026-12-29-content.md`.
+
+## 2026-12-30 · distribution
+- No site changes. Report `.agent/reports/2026-12-30-distribution.md`. Nothing posted or sent (run prompt is draft-only; playbook 2.5 still differs).
+- No referral data: GA4 deselected in Windsor, Porter tools not present.
+- Drafts: r/German (telc B2 points per answer + Reading 3 ad words, link to the 12-29 B2 exam page), r/germanlearning (10 Nomen-Verb-Verbindungen
+  self-test, link to the 12-25 page; replaces the unposted 12-16 connectors draft this week).
+- Backlink targets: Omniglot German links, TH Ingolstadt Sprachenzentrum self-study DaF page, unibz "Useful links – learning German" PDF, AlternativeTo "Learn German" tag (owner account needed).
