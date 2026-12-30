@@ -362,7 +362,8 @@ commits. Record every title/description change with old and new text.
   Porter Metrics (free plan 3 accounts = GSC + GA4 fit, 30 days history, MCP reads free). PLAYBOOK §5 gets a transition note:
   Search Console via Windsor until Porter's tools appear, then both sources via Porter and no more Windsor.
   Direct Google API route checked: not possible (googleapis.com blocked by the workspace network allowlist).
-- Prompts of the analytics, content and distribution scheduled tasks now point at PLAYBOOK §5 instead of naming Windsor.
+- Prompts of the analytics and content scheduled tasks now point at PLAYBOOK §5 instead of naming Windsor; the distribution
+  task followed on 2026-12-30 after the owner approved it (the first attempt was blocked by auto mode).
 - Backlog: owner action item for connecting Porter. No site changes.
 
 ## 2026-12-28 · technical-seo
