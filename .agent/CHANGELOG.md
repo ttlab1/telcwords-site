@@ -402,3 +402,18 @@ commits. Record every title/description change with old and new text.
 - Owner approved automatic IndexNow submission. PLAYBOOK §3.5: every agent submits new or substantially changed page URLs to IndexNow after
   live verification. Content task prompt updated (IndexNow step; prefer improving existing pages while the INDEXING backlog item is open;
   list unindexed URLs for the owner in the report).
+
+## 2026-12-31 · analytics
+- Search Console via Windsor (Porter tools not present; GA4 no data). GSC 12-02 – 12-29: 130 clicks, 1,762 impr, pos 8.9 (prev. report 76 / 935 / 8.9;
+  baseline 19 / 289). H2 (12-16 – 12-29) 94 clicks vs H1 36: all level pages rose together → site-wide ranking recovery.
+- Verdicts: start.html hub (12-03) worked (1/14 → 5/113, pos 6.8); A1/B1 title test neutral, closed; articles guide retitle (12-10) gave reach, 0 clicks.
+- `d1cdb45`: articles guide: new `#chart` section (der/die/das chart from the page's own numbers), "Article lookup" → "Article finder".
+  Title `Der, Die, Das Rules + Article Lookup for 2,420 Nouns | TELC Words` → `Der Die Das Chart + Article Finder for 2,420 German Nouns | TELC Words`.
+  Description `Der, die or das? Look up the article of 2,420 German nouns from TELC A1–C1, and learn which ending rules really work, tested on our word lists.`
+  → `Der, die or das? A free article finder for 2,420 German nouns (TELC A1–C1) and a der/die/das chart of the ending rules that really work.`
+  H1 `Der, Die, Das: German Article Rules and Noun Lookup` → `Der, Die, Das Chart, Rules and Article Finder`. Judge from 2027-01-21 (before: 184 impr / 14 d, pos 17.2, 0 clicks).
+- `d1cdb45`: A2 list description `Complete TELC A2 German word list with English meanings and articles: 1,049 words you can search, learn and practise free with the TELC Words game.`
+  → `All 1,049 TELC A2 German words with der/die/das and English meanings. Search the list, print it or save it as a PDF, then practise free in a quick game.`
+  (title unchanged). Judge from 2027-01-21 (before: 70 impr, pos 6.2, 1 click).
+- `d1cdb45`: contextual links B1 list → B2 exam format; B2 + C1 lists → words per level. Sitemap lastmod (5 URLs). deploy-check.txt = 2026-12-31T12:54:36Z.
+- inspect_url: still 0 of 9 new pages indexed. Live: all changes verified by direct WebFetch. IndexNow (new §3.5): submission of the 5 changed URLs refused by the fetch tool (PROVENANCE_REQUIRED) → not submitted. Report `.agent/reports/2026-12-31-analytics.md`.

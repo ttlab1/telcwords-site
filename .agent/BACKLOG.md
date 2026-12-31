@@ -148,10 +148,18 @@ findings at the right place, and keep this file short and current.
       crawled, not indexed: verbs with prepositions (crawled 12-02), noun plurals (12-13), reflexive verbs (12-24);
       discovered, never crawled: separable verbs, words per level, Nomen-Verb-Verbindungen; unknown to Google: connectors, B1 exam format, B2 exam format.
       Older pages (B2 list, tips) indexed. Sitemap OK (0 errors, downloaded 2026-12-30). All 9 submitted to IndexNow (Bing) 2026-12-30.
-      OWNER: "Request indexing" in Search Console for these 9 (no API exists). Agents: re-inspect weekly (analytics run); until some get indexed,
+      2026-12-31 re-inspect: unchanged (0 of 9 indexed). OWNER: "Request indexing" in Search Console for these 9 (no API exists). Agents: re-inspect weekly (analytics run); until some get indexed,
       prefer improving/expanding existing indexed pages over adding many new ones, and submit every new/changed URL to IndexNow.
+- [x] 2026-12-31 (`d1cdb45`, analytics): articles guide verdict (12-10 retitle: impr ×1.9, 0 clicks) → `#chart` section + "Chart + Article Finder" title/description/H1.
+      Do not change title/description before 2027-01-21; judge then (before: 184 impr / 14 d, pos 17.2, 0 clicks).
+- [x] 2026-12-31 (`d1cdb45`): A2 list description mentions print/PDF (CTR 1.4 % at pos 6.2). Judge 2027-01-21 against A1 (unchanged).
+- [x] 2026-12-31: start.html hub verdict: worked (H1 1/14 → H2 5/113, pos 6.8). A1/B1 title test: neutral, closed (all level pages moved together).
+- [ ] 2026-12-31: if A2 improves, consider the same PDF wording for the A1 and B1 descriptions ("telc b1 vocabulary list pdf" pos 9.5, 0 clicks).
+- [ ] 2026-12-31: start.html CTR 4.4 % (113 impr, pos 6.8; queries "telc liste", "telc wortliste"); review its snippet after 2027-01-14 if still low.
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
 
+- [ ] Content idea (analytics 12-31): "der die das chart/table/finder" queries → handled on the articles guide (no new page). "b1 lesen telc"
+      (pos 18) → B1 exam format page covers it once indexed. Turkish "telc a1/a2/b1/b2/c1 kelime listesi pdf" at 6–28 → monthly review.
 - [ ] Content idea (analytics 12-10): "c1 german vocabulary list pdf" (C1 pos 9) and "telc b1 vocabulary list with
       meaning" (B1 pos 9) are covered by existing pages; no new page needed. Watch "der die das words list"-type
       queries after the lookup; a separate list page would overlap the guide, so only if queries clearly ask for it.
