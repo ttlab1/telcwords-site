@@ -397,3 +397,8 @@ commits. Record every title/description change with old and new text.
   3 unknown). B2 list and tips guide indexed. Sitemap: 0 errors, downloaded 2026-12-30. Request indexing has no API → owner action.
 - `70cbde5`: IndexNow key file `/95823853d230200aff1d50a03720b329.txt`; all 9 URLs submitted to api.indexnow.org (GET, empty responses; status not visible).
 - PLAYBOOK §5: note on inspect_url / list_sitemaps and IndexNow. Backlog: indexing item rewritten.
+
+## 2026-12-31 · owner decision
+- Owner approved automatic IndexNow submission. PLAYBOOK §3.5: every agent submits new or substantially changed page URLs to IndexNow after
+  live verification. Content task prompt updated (IndexNow step; prefer improving existing pages while the INDEXING backlog item is open;
+  list unindexed URLs for the owner in the report).

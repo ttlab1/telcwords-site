@@ -90,6 +90,9 @@ hosting panel any more: this repository is the only way the site changes.
    content is live and the pages render. The cloud shell itself cannot reach the
    site; use the web fetch tool, or the built-in browser if it happens to be
    available. If verification is impossible, say so plainly in the report.
+   Then submit every new or substantially changed page URL to IndexNow (Bing), one web fetch per URL
+   (`https://api.indexnow.org/indexnow?url=<url>&key=95823853d230200aff1d50a03720b329`; owner decision 2026-12-31),
+   and list the submitted URLs in the report. Not for .agent files, sitemap-only or deploy-check changes.
 6. If a change broke something and cannot be fixed with one corrective commit,
    revert it, confirm the site is healthy, and report.
 7. Append one dated entry to `.agent/CHANGELOG.md` and write a report file
