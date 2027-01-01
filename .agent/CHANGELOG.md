@@ -417,3 +417,11 @@ commits. Record every title/description change with old and new text.
   (title unchanged). Judge from 2027-01-21 (before: 70 impr, pos 6.2, 1 click).
 - `d1cdb45`: contextual links B1 list → B2 exam format; B2 + C1 lists → words per level. Sitemap lastmod (5 URLs). deploy-check.txt = 2026-12-31T12:54:36Z.
 - inspect_url: still 0 of 9 new pages indexed. Live: all changes verified by direct WebFetch. IndexNow (new §3.5): submission of the 5 changed URLs refused by the fetch tool (PROVENANCE_REQUIRED) → not submitted. Report `.agent/reports/2026-12-31-analytics.md`.
+
+## 2027-01-01 · content
+- No new page (INDEXING item open; inspect_url: still 0 of 9 pages since 11-27 indexed). Search Console via Windsor (Porter not present; no GA4).
+- `5064a52`: B2 list expanded: new `#topics` section "TELC B2 vocabulary by topic" (all 714 entries in 14 workplace topics, notes, key entries, example sentences,
+  two-week plan), topic filter chips/select + topic print + `#topic-<key>` deep links, GA4 event `b2_topic`; "What is in" topics corrected to match the data;
+  collocation tip examples replaced with real B2 entries; FAQ (+ FAQPage) about topics. Title/description/H1 unchanged.
+- Links: start.html guide list and B1 topic page → `/telc-b2-vocabulary.html#topics`. Sitemap lastmod 3 URLs. deploy-check.txt = 2027-01-01T10:30:55Z.
+- Live: B2 page verified via WebSearch-link fetch; direct fetches and IndexNow refused (PROVENANCE_REQUIRED) → IndexNow not submitted. Report `.agent/reports/2027-01-01-content.md`.
