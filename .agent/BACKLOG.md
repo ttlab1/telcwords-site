@@ -93,6 +93,9 @@ findings at the right place, and keep this file short and current.
       Akk/Dat per verb, test with GA4 `reflexive_quiz`). Watch impressions from ~2027-01-05. Tables must equal all sich entries in `WORDS`.
 - [x] 2026-12-25 (`8527a1c`): NEW `german-nomen-verb-verbindungen.html` (78 B2/C1 noun-verb phrases by verb, test with GA4 `nvv_quiz`). Watch
       impressions from ~2027-01-08. Verified live 2026-12-28 (technical-seo). Rows asserted against `WORDS`; regenerate if they change.
+- [x] 2027-01-01 (`5064a52`): B2 list: "TELC B2 vocabulary by topic" (14 workplace topics covering all 714 entries, filter/print per topic, GA4 `b2_topic`).
+      Judge from ~2027-01-22 (B2 list impr/pos, "wortschatz"/topic queries). `data-t` topics must be re-assigned if `WORDS.B2` changes.
+- [ ] Same topic view for the C1 list (data looks chapter-ordered; "telc c1 hochschule wortschatz" pos 2) — after the B2 verdict.
 - [ ] Per-level study plans (for example "TELC B1 in 8 weeks: vocabulary plan").
 - [x] Verb pages: separable verbs 2026-11-27; verbs with prepositions 2026-12-01; reflexive verbs 2026-12-22; Nomen-Verb-Verbindungen 2026-12-25.
 - [ ] `WORDS` data notes (owner decision, agents may not edit): `ausrechnen` entry
@@ -148,12 +151,13 @@ findings at the right place, and keep this file short and current.
       crawled, not indexed: verbs with prepositions (crawled 12-02), noun plurals (12-13), reflexive verbs (12-24);
       discovered, never crawled: separable verbs, words per level, Nomen-Verb-Verbindungen; unknown to Google: connectors, B1 exam format, B2 exam format.
       Older pages (B2 list, tips) indexed. Sitemap OK (0 errors, downloaded 2026-12-30). All 9 submitted to IndexNow (Bing) 2026-12-30.
-      2026-12-31 re-inspect: unchanged (0 of 9 indexed). OWNER: "Request indexing" in Search Console for these 9 (no API exists). Agents: re-inspect weekly (analytics run); until some get indexed,
+      2026-12-31 re-inspect: unchanged (0 of 9 indexed). 2027-01-01 re-inspect (content): unchanged (0 of 9). OWNER: "Request indexing" in Search Console for these 9 (no API exists). Agents: re-inspect weekly (analytics run); until some get indexed,
       prefer improving/expanding existing indexed pages over adding many new ones, and submit every new/changed URL to IndexNow.
 - [x] 2026-12-31 (`d1cdb45`, analytics): articles guide verdict (12-10 retitle: impr ×1.9, 0 clicks) → `#chart` section + "Chart + Article Finder" title/description/H1.
       Do not change title/description before 2027-01-21; judge then (before: 184 impr / 14 d, pos 17.2, 0 clicks).
 - [x] 2026-12-31 (`d1cdb45`): A2 list description mentions print/PDF (CTR 1.4 % at pos 6.2). Judge 2027-01-21 against A1 (unchanged).
 - [x] 2026-12-31: start.html hub verdict: worked (H1 1/14 → H2 5/113, pos 6.8). A1/B1 title test: neutral, closed (all level pages moved together).
+- [ ] IndexNow NOT yet submitted (fetch refused 12-31 and 01-01): articles guide, A2, B1, B2, C1 lists. Submit when fetch works.
 - [ ] 2026-12-31: if A2 improves, consider the same PDF wording for the A1 and B1 descriptions ("telc b1 vocabulary list pdf" pos 9.5, 0 clicks).
 - [ ] 2026-12-31: start.html CTR 4.4 % (113 impr, pos 6.8; queries "telc liste", "telc wortliste"); review its snippet after 2027-01-14 if still low.
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
