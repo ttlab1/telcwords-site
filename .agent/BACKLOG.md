@@ -160,6 +160,7 @@ findings at the right place, and keep this file short and current.
 - [ ] IndexNow NOT yet submitted (fetch refused 12-31 and 01-01): articles guide, A2, B1, B2, C1 lists. Submit when fetch works.
 - [ ] 2026-12-31: if A2 improves, consider the same PDF wording for the A1 and B1 descriptions ("telc b1 vocabulary list pdf" pos 9.5, 0 clicks).
 - [ ] 2026-12-31: start.html CTR 4.4 % (113 impr, pos 6.8; queries "telc liste", "telc wortliste"); review its snippet after 2027-01-14 if still low.
+- [x] 2027-01-02 (`452ede5`, owner request): "Printable PDF list" button next to the practise CTA on A1–C1 lists (GA4 `pdf_jump`). Judge with GA4 events + "pdf" query CTR from ~2027-01-23.
 - [x] 2026-11-26: owner will not pay for Windsor; use the 14+14-day method (PLAYBOOK §5).
 
 - [ ] Content idea (analytics 12-31): "der die das chart/table/finder" queries → handled on the articles guide (no new page). "b1 lesen telc"

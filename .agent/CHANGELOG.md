@@ -425,3 +425,11 @@ commits. Record every title/description change with old and new text.
   collocation tip examples replaced with real B2 entries; FAQ (+ FAQPage) about topics. Title/description/H1 unchanged.
 - Links: start.html guide list and B1 topic page → `/telc-b2-vocabulary.html#topics`. Sitemap lastmod 3 URLs. deploy-check.txt = 2027-01-01T10:30:55Z.
 - Live: B2 page verified via WebSearch-link fetch; direct fetches and IndexNow refused (PROVENANCE_REQUIRED) → IndexNow not submitted. Report `.agent/reports/2027-01-01-content.md`.
+
+## 2027-01-02 · owner request (in the 12-31 analytics session)
+- `452ede5`: A1–C1 level lists: secondary button "📄 Printable PDF list" next to the first "Practise TELC <lv> words now" button, jumping to `#print`
+  (on B2 the print section sits ~15,000 px down on mobile, below the topic section). GA4 event `pdf_jump` (level). CSS `.pdf-jump` only; no
+  title/description/H1 change; index.html untouched. Sitemap lastmod 2027-01-02 (5 URLs). deploy-check.txt = 2027-01-02T11:18:25Z.
+- Reason: "telc b2 vocabulary list pdf" is the top visible query (20 impr, pos 5.4, 3 clicks in 12-02 – 12-29); 8 "pdf" query rows in total.
+- Live: deploy-check and all five pages verified by WebFetch. No IndexNow submission (small UI change, not a substantial content change, §3.5).
+- Judge: `pdf_jump` + `print_list` events once GA4 is available; "pdf" query CTR from ~2027-01-23.
