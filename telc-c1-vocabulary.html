@@ -80,6 +80,7 @@ footer a{color:var(--muted);margin-right:12px;display:inline-block;margin-bottom
 :root{--ac:#ef4444}main p a:not(.play),main li a:not(.play),main details a{text-decoration:underline;text-underline-offset:2px}a:focus-visible,summary:focus-visible,#q:focus-visible{outline:2px solid var(--ac);outline-offset:2px}td{overflow-wrap:anywhere}
 .printbar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 8px}
 .pbtn{background:var(--s1);border:1.5px solid var(--border);color:var(--text);font:inherit;font-weight:700;font-size:.92rem;border-radius:12px;padding:10px 16px;cursor:pointer}
+.pdf-jump{display:inline-block;text-decoration:none}.pdf-jump:hover{border-color:var(--text)}
 .pbtn:hover{border-color:var(--ac)}.pbtn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .print-only{display:none}
 @media print{
@@ -119,7 +120,7 @@ a{color:#000!important;text-decoration:none!important}
 <h1>TELC C1 German Vocabulary List: 1,264 Words with English</h1>
 <p>telc Deutsch C1 tests advanced, near-fluent German: understanding demanding texts, expressing yourself spontaneously and using precise, formal and academic language. Vocabulary is organised around themes such as studying, mobility, technology, health, society and the environment, with many fixed phrases and verb-preposition combinations.</p>
 <p>Below is the full C1 word list used in TELC Words, with English meanings and the article for every noun. Search it, scan it by letter, <a href="#print">print it or save it as a PDF</a>, then play it as a quick-fire game with a timer, streaks and bonus rounds to make the words stick.</p>
-<div class="cta"><a class="play big" href="/?level=c1">▶ Practise TELC C1 words now</a><small>Free · no sign-up · works on your phone</small></div>
+<div class="cta"><a class="play big" href="/?level=c1">▶ Practise TELC C1 words now</a><a class="pbtn pdf-jump" href="#print" onclick="if(window.gtag)gtag('event','pdf_jump',{level:'c1'})">📄 Printable PDF list</a><small>Free · no sign-up · works on your phone</small></div>
 </section>
 
 <h2>What is in the TELC C1 list</h2>
